@@ -14,7 +14,7 @@ ApplicationPaths[1]=/images
 bEnabled=True
 ListenPort=8075
 ```
-To be able to access the web admin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword=`.  Once finished, save and launch server so you can test to make sure web admin is working.
+To be able to access the web admin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword=`.  Once finished, save and launch your server so you can test to make sure web admin is working.
 
 ## Enabling Map Voting
 In web admin you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini`, but doing it from web admin is easier.  You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`.  To make sure the server properly saves, shut down the server and restart (a crash will likely cause this change to not save).  
