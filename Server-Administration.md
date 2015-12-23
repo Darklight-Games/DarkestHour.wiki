@@ -7,3 +7,5 @@
 [[Launch Dedicated Server]]
 
 [[Fast Downloads]]
+
+[[Server Troubleshooting]]
