@@ -32,7 +32,7 @@ DH 6.0 now comes with an admin mutator, which isn't fully supported yet, but can
 ucc server DH-Brecourt.rom?game=DH_Engine.DarkestHourGame?MaxPlayers=64?Mutator=DH_AdminMenuMutator.DHAdminMenuMutator -log=ServerLog.log -mod=DarkestHour -ini=DarkestHour.ini
 ```
 
-Next you will need to add in the `DarkestHour.ini` block.
+Next, you will need to add the following to the end of your `DarkestHour.ini` file:
 
 ```
 [DH_AdminMenuMutator_WIP.DH_AdminMenuMutator]
