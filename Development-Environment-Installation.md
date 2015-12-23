@@ -1,4 +1,4 @@
-This guide will walk you through the steps needed to install the development environment.
+This guide will walk you through the steps needed to install the development environment on your Windows machine.
 
 Follow each step carefully!
 
