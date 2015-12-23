@@ -1,7 +1,7 @@
 This guide will step you through the process of configuring your newly setup Darkest Hour: Europe 44'-45' server.
 
 ## Editing the `DarkestHour.ini` file
-Most configuration will be done by editing the `DarkestHour.ini` file which is located in `<INSTALL_DIR>\DarkestHour\System\` and should be done in a text editor such as notepad.  It is important to note before editing the config file to ensure the server is not running as it will prevent you from saving your edits as intended.  
+Most configuration will be done by editing `<INSTALL_DIR>\DarkestHour\System\DarkestHour.ini` and can be done in any text editor.
 
 ## Enabling WebAdmin
 After opening `DarkestHour.ini` find `[UWeb.WebServer]` and set it to be enabled like so:
@@ -14,7 +14,7 @@ ApplicationPaths[1]=/images
 bEnabled=True
 ListenPort=8075
 ```
-To be able to access the web admin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword=`.  Once finished, save and launch your server so you can test to make sure web admin is working.
+To be able to access the web admin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword`.  Once finished, save and launch your server to ensure WebAdmin is working.
 
 ## Enabling Map Voting
 In web admin you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini`, but doing it from web admin is easier.  You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`.  To make sure the server properly saves, shut down the server and restart (a crash will likely cause this change to not save).  
