@@ -3,11 +3,11 @@ This guide will step you through the process of how to install a Darkest Hour: E
 ## Install SteamCMD
 To download the most up-to-date server files, you must have SteamCMD installed on your machine.
 
-Click [here](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) to download the latest version of SteamCMD. 
+Click [here](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD) to get instructions on installing the latest version of SteamCMD.
 
 ## Download Server Files
 
-Open a new command prompt (Windows) or Terminal window (OSX, Linux) and enter the following commands, being sure to replace values like `<STEAMCMD_DIR>` with the correct values for your machine.
+Open a new command prompt (Windows) or Terminal window (Linux) and enter the following commands, being sure to replace values like `<STEAMCMD_DIR>` with the correct values for your machine.
 
     cd "<STEAMCMD_DIR>"
     steamcmd
