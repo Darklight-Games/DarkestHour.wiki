@@ -4,7 +4,7 @@ For servers running custom content, it is highly recommended to host that conten
 
 It is highly recommended that you compress all the files being served on your remote content host.
 
-# Compress File
+# Compressing Files
 
 To 
 ```
