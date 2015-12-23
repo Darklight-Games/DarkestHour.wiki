@@ -1,4 +1,4 @@
-[[Install Development Environment]]
+[[Development Environment Installation]]
 
 [[Programming Standards]]
 
