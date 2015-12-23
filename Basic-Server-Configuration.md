@@ -26,11 +26,11 @@ In web admin you can edit the default map rotation by adjusting which maps are o
 You'll probably want custom content on your server and therefore you will need a redirect to another host (can be a web host).  Players will be redirected to download from this location instead of the server.  Make sure the FDL location is accessible and put in the URL `RedirectToURL` in `DarkestHour.ini`.
 
 ## Configuring the Admin Mutator
-DH 6.0 now comes with an admin mutator, which isn't fully supported yet, but can be useful for those that do a lot of in game administration.  There are a few ways to enable a mutator, the best way is as an argument in the launch command line.  Enable the admin mutator as a mutator in the command line.  For each new argument, you add a ? to separate the arguments.  So it may look like this:
+DH 6.0 now comes with an admin mutator, which isn't fully supported yet, but can be useful for those that do a lot of in game administration.  There are a few ways to enable a mutator, the best way is as an argument in the launch command line.  Enable the admin mutator as a mutator in the command line.  For each new argument, you add a `?` to separate the arguments.  For example:
 
-> 
+```
 ucc server DH-Brecourt.rom?game=DH_Engine.DarkestHourGame?MaxPlayers=64?Mutator=DH_AdminMenuMutator.DHAdminMenuMutator -log=ServerLog.log -mod=DarkestHour -ini=DarkestHour.ini
-> 
+```
 
 Next you will need to add in the `DarkestHour.ini` block.
 
