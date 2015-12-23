@@ -5,3 +5,5 @@
 [[[Advanced] Server Configuration|[Advanced] Server Configuration]]
 
 [[Launch Dedicated Server|Launch-Dedicated-Server]]
+
+[[Fast Downloads]]
