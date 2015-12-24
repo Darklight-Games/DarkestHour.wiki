@@ -1,5 +1,3 @@
-[[Development Environment Installation]]
-
-[[Programming Standards]]
-
-[[Level Design]]
+* [[Development Environment Installation]]
+* [[Programming Standards]]
+* [[Level Design]]
