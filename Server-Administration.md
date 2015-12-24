@@ -6,6 +6,6 @@
 
 [[Launch Dedicated Server]]
 
-[[Fast Downloads]]
+[[HTTP Downloads]]
 
 [[Server Troubleshooting]]
