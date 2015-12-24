@@ -89,8 +89,6 @@ svn update DarkestHourDev
 12. Select **OK**.
 13. Select **Apply**.
 
-## Red Orchestra SDK ##
-
 # Install & Configure WOTgreal #
 
 [[WOTgreal Configuration]]
