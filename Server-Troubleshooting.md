@@ -1,1 +1,0 @@
-# An unknown Steam error is preventing you from connecting to this server. If the problem persists please contact Valve for support.
