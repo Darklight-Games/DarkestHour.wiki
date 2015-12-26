@@ -1,5 +1,5 @@
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Launch Dedicated Server]]
-* [[HTTP Downloads]]
-* [[Server Troubleshooting]]
+* [[HTTP-Downloads]] (coming soon!)
+* [[Server Troubleshooting]] (coming soon!)
