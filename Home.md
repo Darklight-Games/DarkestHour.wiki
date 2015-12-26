@@ -1,4 +1,4 @@
-![](images/common/logo.png)
+![](images/shared/logo.png)
 
 Welcome to the Darkest Hour: Europe '44-'45 wiki!
 
