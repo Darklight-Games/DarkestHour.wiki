@@ -73,7 +73,7 @@ svn update DarkestHourDev
 
 # Create Shortcuts #
 
-## DarkestHourDev ##
+## Game ##
 
 1. Navigate to your desktop.
 2. Right-click the desktop.
@@ -88,6 +88,16 @@ svn update DarkestHourDev
 11. For **Look for icons in this file:**, input `%RODIR%\DarkestHourDev\Help\DHIcon1.ico`
 12. Select **OK**.
 13. Select **Apply**.
+
+## Editor ##
+
+1. Navigate to your desktop.
+2. Right-click the desktop.
+3. Select **New**>**Shortcut**.
+4. For **Type location for item**, input `"%RODIR%\System\ROEd.exe" -mod=DarkestHourDev -nogamma`.
+5. Select **Next**.
+6. For **Type a name for this shortcut:**, input `DarkestHourDev Editor`.
+7. Select **Finish**.
 
 # Install & Configure WOTgreal #
 
