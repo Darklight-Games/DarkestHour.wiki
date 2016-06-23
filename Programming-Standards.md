@@ -40,7 +40,7 @@ else
 
 Consistent naming of variables, classes and functions is incredibly important.
 
-Borrowing from existing standards, **all** names must employ [camel case](https://en.wikipedia.org/wiki/CamelCase) for consistency.
+Borrowing from existing standards, **all** names must employ [CamelCase](https://en.wikipedia.org/wiki/CamelCase) for consistency.
 
 ## Classes ##
 
