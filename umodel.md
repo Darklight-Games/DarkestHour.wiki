@@ -1,0 +1,1 @@
+[[umodel]] is a program used to extract assets from Unreal engine packages. Using [[umodel]] to export packages is preferred over in-editor export because it allows for greater control and is generally considered to be more stable.
