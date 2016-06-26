@@ -3,7 +3,7 @@
 # Prerequisites
 Make sure you have [cloned the source code repository](https://github.com/DarklightGames/DarkestHour/wiki/Development-Environment-Installation#clone-source-code-repository).
 
-While not technically necessary, it's also recommended to add the `umodel` path to your system `PATH` so that you can invoke umodel.exe from any directory:
+While not technically necessary, it's also recommended to add the `umodel` path to your system `PATH` so that you can invoke `umodel.exe` from any directory:
 
 
 1. Open **System Information** by pressing *Windows + Pause*.
