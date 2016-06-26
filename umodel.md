@@ -14,7 +14,7 @@ While not technically necessary, it's also recommended to add the `umodel` path 
 7. Select **OK**.
 
 # Example
-Below is an example of how to use `umodel` to extract all the Tiger Tank animation and related assets (textures etc.).
+Below is an example of how to use `umodel` to extract all Tiger Tank assets (meshes, animations, textures etc.).
 
     cd %RODIR%
     umodel -export DH_TigerTank_anm -out=DH_TigerTank_anm
