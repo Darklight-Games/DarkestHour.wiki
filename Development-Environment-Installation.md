@@ -5,7 +5,7 @@ Follow each step carefully!
 # Prerequisites
 This guide assumes that you already have [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
 
-# Install Red Orchestra SDK #
+# Install Red Orchestra SDK
 
 1. Open Steam.
 2. Select **Library**, then **Tools**.
