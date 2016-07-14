@@ -35,4 +35,4 @@ The server executable is called `ucc`. It lives in your `<INSTALL_DIR>/System` d
 
     ucc server DH-Brecourt?game=DH_Engine.DarkestHourGame -mod=DarkestHour -ini=DarkestHour.ini
 
->For Windows users, there is a batch file located at `<INSTALL_DIR>/System/dh_server_launcher.bat` that already has these commands pre-loaded.
+For Windows users, there is a batch file located at `<INSTALL_DIR>/System/dh_server_launcher.bat` that already has these commands pre-loaded.
