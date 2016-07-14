@@ -1,8 +1,8 @@
-[[make]] is a Python script that compiles scripts for modifications of Red Orchestra: Ostfront such as `DarkestHourDev`.
+`make` is a Python script that compiles scripts for modifications of Red Orchestra: Ostfront such as `DarkestHourDev`.
 
-Unlike `ucc.exe` and WOTgreal, [[make]] will copy successfully compiled packages to their respective folders.
+Unlike `ucc.exe` and WOTgreal, `make` will copy successfully compiled packages to their respective folders.
 
-Like `ucc.exe`, it will only attempt to compile and perform file operations on packages that are listed in the `<ModName>.ini`'s [[EditPackages]] entries.
+Like `ucc.exe`, it will only attempt to compile and perform file operations on packages that are listed in the `<ModName>.ini`'s `EditPackages` entries.
 
 # Usage
 
