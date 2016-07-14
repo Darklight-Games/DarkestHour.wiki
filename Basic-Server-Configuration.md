@@ -14,19 +14,19 @@ ApplicationPaths[1]=/images
 bEnabled=True
 ListenPort=8075
 ```
-To be able to access the web admin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword`.  Once finished, save and launch your server to ensure WebAdmin is working.
+To be able to access the WebAdmin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword`.  Once finished, save and launch your server to ensure WebAdmin is working.
 
 ## Enabling Map Voting
-In web admin you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini`, but doing it from web admin is easier.  You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`.  To make sure the server properly saves, shut down the server and restart (a crash will likely cause this change to not save).  
+In WebAdmin, you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini` configuration file, but doing it from WebAdmin is easier. You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`. To make sure the server properly saves this, shut down the server and restart.
 
 ## Configuring the map list (active map rotation)
-In web admin you can edit the default map rotation by adjusting which maps are on or off the rotation.  Once finished click `Save` and then `Use` at the top.  You can also setup multiple and different lists if needed.
+You can edit the default map rotation in WebAdmin by adjusting which maps are on or off the rotation.  Once finished click `Save` and then `Use` at the top.  You may also configure multiple lists, if needed.
 
 ## Enabling Fast Downloading
 You'll probably want custom content on your server and therefore you will need a redirect to another host (can be a web host).  Players will be redirected to download from this location instead of the server.  Make sure the FDL location is accessible and put in the URL `RedirectToURL` in `DarkestHour.ini`.
 
 ## Configuring the Admin Mutator
-DH 6.0 now comes with an admin mutator, which isn't fully supported yet, but can be useful for those that do a lot of in game administration.  There are a few ways to enable a mutator, the best way is as an argument in the launch command line.  Enable the admin mutator as a mutator in the command line.  For each new argument, you add a `?` to separate the arguments.  For example:
+Darkest Hour now comes with an admin mutator, which isn't fully supported yet, but can be useful for those that do a lot of in-game administration.  There are a few ways to enable a mutator, the best way is as an argument in the launch command line.  Enable the admin mutator as a mutator on the command line.  For each new argument, you add a `?` to separate the arguments.  For example:
 
 ```
 ucc server DH-Brecourt.rom?game=DH_Engine.DarkestHourGame?MaxPlayers=64?Mutator=DH_AdminMenuMutator.DHAdminMenuMutator -log=ServerLog.log -mod=DarkestHour -ini=DarkestHour.ini
