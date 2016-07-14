@@ -1,11 +1,11 @@
 This guide will step you through the process of how to install a Darkest Hour: Europe '44-'45 server on your Windows or Linux machine.
 
-## Install SteamCMD
+# Install SteamCMD
 To download the most up-to-date server files, you must have SteamCMD installed on your machine.
 
 Click [here](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD) to get instructions on installing the latest version of SteamCMD.
 
-## Download Server Files
+# Download Server Files
 
 Open a new command prompt (Windows) or Terminal window (Linux) and enter the following commands, being sure to replace values like `<STEAMCMD_DIR>` with the correct values for your machine.
 
@@ -24,11 +24,15 @@ Open a new command prompt (Windows) or Terminal window (Linux) and enter the fol
 | `STEAM_PASSWORD`      | Your Steam account password
 | `INSTALL_DIR` | The directory where you want your server to be installed (eg. `C:\RedOrchestraDedicatedServer`)
 
-## Modify `steam_appid.txt`
+# Modify `steam_appid.txt`
 
 Open `<INSTALL_DIR>\System\steam_appid.txt` and change the contents to:
 
     1280
 
-## Done!
-You're done! Easy, huh? Now that you have your dedicated server installed, let's show you [[how to launch your server|Launch-Dedicated-Server]].
+# Launch!
+The server executable is called `ucc`. It lives in your `<INSTALL_DIR>/System` directory. To launch your server, run the executable and supply it with (at bare minimum) the following arguments:
+
+    ucc server DH-Brecourt?game=DH_Engine.DarkestHourGame -mod=DarkestHour -ini=DarkestHour.ini
+
+>For Windows users, there is a batch file located at `<INSTALL_DIR>/System/dh_server_launcher.bat` that already has these commands pre-loaded.
