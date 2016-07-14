@@ -1,3 +1,4 @@
+# Guides
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Launch Dedicated Server]]
