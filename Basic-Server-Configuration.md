@@ -42,4 +42,4 @@ bShowRealismMenu=True
 ```
 
 ## Adjust the map voting time
-We recommend reducing the default map voting time from 70 seconds to 20-30 seconds.  You can do this in web admin under `Defaults > Map Voting` and modifying `Voting Time Limit`.
+We recommend reducing the default map voting time from `70` seconds to `30` seconds.  You can do this in WebAdmin under `Defaults > Map Voting` and modifying `Voting Time Limit`.
