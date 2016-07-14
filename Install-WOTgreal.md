@@ -1,4 +1,4 @@
-[[WOTgreal]] is the de-facto IDE for programming in UnrealScript.
+WOTgreal is the de-facto IDE for programming in UnrealScript.
 
 # Installation #
 
