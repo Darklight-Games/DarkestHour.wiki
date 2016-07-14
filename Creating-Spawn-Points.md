@@ -1,2 +1,0 @@
-# History
-Before version 6.0, Darkest Hour level had a menagerie of inconsistent, buggy and often confusing spawning systems. The new spawn point system in 6.0 is meant to supplant all of them in favor of a consistent, straight-forward and easy-to-use system heavily inspired by Battlefield 2 and Planetside 2.
