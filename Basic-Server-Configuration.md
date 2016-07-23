@@ -32,14 +32,20 @@ Darkest Hour now comes with an admin mutator, which isn't fully supported yet, b
 ucc server DH-Brecourt.rom?game=DH_Engine.DarkestHourGame?MaxPlayers=64?Mutator=DH_AdminMenuMutator.DHAdminMenuMutator -log=ServerLog.log -mod=DarkestHour -ini=DarkestHour.ini
 ```
 
-Next, you will need to add the following to the end of your `DarkestHour.ini` file:
+Next, if you want to enable certain menu options, you will need to add the following to the end of your `DarkestHour.ini` file, and change options to True to enable them:
 
 ```
-[DH_AdminMenuMutator_WIP.DH_AdminMenuMutator]
-bBypassAdminLogin=True
-bParaDropPlayerAllowed=True
-bShowRealismMenu=True
+[DH_AdminMenuMutator.DH_AdminMenuMutator]
+bParaDropPlayerAllowed=False
+bShowRealismMenu=False
+bBypassAdminLogin=False
 ```
+
+The bParaDropPlayerAllowed option gives extra options to drop any player, including one in a vehicle, at any specified point in the map, including objectives. You may not want this on a public server, although it can be useful for moving a spawncamper who ignores warnings to move back. But it is certainly very useful on a test server for rapidly moving around the map.
+
+The bShowRealismMenu option was originally for helping an admin to run a realism match. But it is probably more useful on a test server. The menu option to slow or speed up the game is especially useful in test. Apart from running a realism match, this option really has no place on a public server.
+
+And you definitely do not want the bBypassAdminLogin option enabled on a public server - otherwise all players can use all thee admin options ! This is purely intended for a test server, to allow easy use of 'admin' options without needing to log in. Note that in single player mode, there is no need for admin login.
 
 ## Adjust the map voting time
 We recommend reducing the default map voting time from `70` seconds to `30` seconds.  You can do this in WebAdmin under `Defaults > Map Voting` and modifying `Voting Time Limit`.
