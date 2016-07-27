@@ -35,14 +35,14 @@ We use Python to supplement our build process.
 1. Open a *Command Window* by pressing <kbd>⌘</kbd>+<kbd>R</kbd>, typing `cmd`, and selecting **OK**.
 2. Enter the following commands:
 
+> NOTE: Replace `<RODIR>` with the path to your Red Orchestra directory (eg. `C:\Program Files (x86)\Steam\SteamApps\common\Red Orchestra`)
+
 ```
 cd "<RODIR>"
 git clone https://github.com/DarklightGames/DarkestHour.git tmp
 xcopy tmp . /e /h /y
 rmdir /s /q tmp
 ```
-
-> NOTE: Replace `<RODIR>` with the path to your Red Orchestra directory (eg. `C:\Program Files (x86)\Steam\SteamApps\common\Red Orchestra`)
 
 # Modify `steam_appid.txt` #
 
