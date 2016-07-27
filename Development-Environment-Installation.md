@@ -32,7 +32,7 @@ We use Python to supplement our build process.
 
 # Clone Repository #
 
-1. Open a *Command Window* by pressing <kbd>⌘</kbd>+<kbd>R</kbd>, typing `cmd`, and selecting **OK**.
+1. Open a *Command Window* by pressing <kbd>⌘</kbd>+<kbd>R</kbd>, typing `cmd`, then pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd>.
 2. Enter the following commands:
 
 > NOTE: Replace `<RODIR>` with the path to your Red Orchestra directory (eg. `C:\Program Files (x86)\Steam\SteamApps\common\Red Orchestra`)
