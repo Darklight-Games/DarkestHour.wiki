@@ -45,8 +45,10 @@ rmdir /s /q tmp
 ```
 
 # Modify `steam_appid.txt` #
-
 In order to join `DarkestHourDev` multi-player games, you must modify `steam_appid.txt`.
 
 1. Open `<RODIR>\System\steam_appid.txt`.
 2. Replace `1210` with `1280` and save the file.
+
+# Done!
+Nice work! You're now ready to work with DarkestHourDev! Have a read on how to launch the game and the editor.
