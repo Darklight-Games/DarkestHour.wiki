@@ -1,7 +1,7 @@
 [`umodel`](http://www.gildor.org/en/projects/umodel) is a program we use to extract assets from Unreal engine packages. Using `umodel` to export packages is preferred over in-editor export because it allows for greater control and is generally considered to be more stable.
 
 # Prerequisites
-Make sure you have [cloned the source code repository](https://github.com/DarklightGames/DarkestHour/wiki/Development-Environment-Installation#clone-repository).
+Make sure you have [cloned the repository](https://github.com/DarklightGames/DarkestHour/wiki/Development-Environment-Installation#clone-repository).
 
 While not technically necessary, it's also recommended to add the `umodel` path to your system `PATH` so that you can invoke `umodel.exe` from any directory:
 
