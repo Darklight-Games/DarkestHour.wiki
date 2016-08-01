@@ -1,4 +1,4 @@
-[`umodel`](http://www.gildor.org/en/projects/umodel) is a program we use to extract assets from Unreal engine packages. Using `umodel` to export packages is preferred over in-editor export because it allows for greater control and is generally considered to be more stable.
+[`umodel`](http://www.gildor.org/en/projects/umodel) is a program used to extract assets from Unreal engine packages. Using `umodel` to export packages is preferred over in-editor export because it allows for greater control and is generally considered to be more stable.
 
 # Prerequisites
 Make sure you have [cloned the repository](https://github.com/DarklightGames/DarkestHour/wiki/Development-Environment-Installation#clone-repository).
