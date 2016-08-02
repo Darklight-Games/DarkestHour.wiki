@@ -1,5 +1,5 @@
 This guide will teach you basics of how to create a simple mutator.
-
+    
 For illustrative purposes, our task will be to write a mutator that will send a periodic message to all players connected to the server.
 
 # Prerequisites
@@ -24,21 +24,49 @@ Create a file called `MyMutator.uc` inside the `<RODIR>/MyMutator/Classes` direc
 
 Once the file is created, copy and paste the the code below into `MyMutator.uc` and save it.
 
-    class MyMutator extends Mutator;
+	class MyMutator extends Mutator;
 
-    function PostBeginPlay()
-    {
-        SetTimer(60.0, true);
-    }
+	function PostBeginPlay()
+	{
+	    SetTimer(60.0, true);
+	}
 
-    function Timer()
-    {
-        Level.Game.Broadcast(self, "Welcome to" @ GRI.ServerName $ ", enjoy your stay!");
-    }
+	function Timer()
+	{
+	    Level.Game.Broadcast(self, "Welcome to" @ Level.Game.GameReplicationInfo.ServerName $ ", enjoy your stay!");
+	}
 
 # Compiling the mutator
 Now that we've got our mutator package created and some code to execute, we need to compile the package so that it can be executed on your server.
 
-The first thing we need to do is to add the name of our package to a list of packages to be compiled. This file we need to edit is:
+The first thing we need to do is to add the name of our package to a list of packages to be compiled.
 
-    <RODIR>/DarkestHourDev/System/DarkestHourDev.ini
+The file we need to edit is `<RODIR>/DarkestHourDev/System/DarkestHourDev.ini`.
+
+> `DarkestHourDev.ini` does not exist if you have not run DarkestHourDev before. To run `DarkestHourDev`, use the batch file located at `<RODIR>/System/DarkestHourDev.bat`.
+
+Open `DarkestHourDev.ini` in any text editor and search for `EditPackages`. You should see the following:
+
+    ...
+    EditPackages=DH_Effects
+    EditPackages=DH_Engine
+    EditPackages=DH_Game
+    EditPackages=DH_Interface
+    EditPackages=DH_Weapons
+    EditPackages=DH_Vehicles
+    EditPackages=DH_Guns
+    EditPackages=DH_Equipment
+    EditPackages=DH_ATWeapons
+    EditPackages=DH_Mortars
+    EditPackages=DH_LevelActors
+    EditPackages=DH_GerPlayers
+    EditPackages=DH_BritishPlayers
+    EditPackages=DH_USPlayers
+
+In order to compile your mutator, add the following line after the last `EditPackages` line in the file.
+
+    EditPackages=MyMutator
+
+Now we're ready to compile! To compile the mutator, execute the following batch file:
+
+    <RODIR>\tools\make\make.bat
