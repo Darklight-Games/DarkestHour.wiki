@@ -86,7 +86,7 @@ Re-factoring is encouraged, but *only* when the changes are within the scope of 
 
 # Headers #
 
-All Darkest Hour: Europe '44-'45 `*.uc` files should contain the following header:
+All official Darkest Hour: Europe '44-'45 `*.uc` files should contain the following header:
 
 ```
 //==============================================================================
