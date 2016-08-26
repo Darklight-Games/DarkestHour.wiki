@@ -54,13 +54,14 @@ class DHPlayerReplicationInfo
 Underscores (`_`) should **not** be used.
 
 
-## `bool` variables ##
+## `bool` variables and functions ##
 
-All `bool` variables' names should be in the form of a question.  Rather than:
+All `bool` variable and function names should be in the form of a question.  Rather than:
 
 ```
 bDirty
 bCleanRoom
+Protected()
 ```
 
 we use:
@@ -68,6 +69,7 @@ we use:
 ```
 bIsDirty
 bShouldCleanRoom
+IsProtected()
 ```
 
 Additionally, there exists a convention in UnrealScript to prefix all `bool` **variables** with a `b` character (eg. `bIsFoobar`).  While I *personally* dislike the practice, there are already mountains of code in use that adheres to this convention; we therefore adopt it as a de-facto standard.
