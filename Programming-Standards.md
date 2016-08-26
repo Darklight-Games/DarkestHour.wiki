@@ -84,6 +84,56 @@ There is a ton of *terrible*, *awful*, *nasty*, *despicable*, *dirty*, *wretched
 
 Re-factoring is encouraged, but *only* when the changes are within the scope of code that is already being rigorously tested. Major re-factoring simply for the sake of doing so is *highly* discouraged, as it has a high likelihood of creating knock-on bugs that may get into a live build without ever having been identified.
 
+# Defensive Programming #
+
+When writing code, employ [defensive programming](https://en.wikipedia.org/wiki/Defensive_programming) techniques to ensure that likely and unlikely errors are guarded against and handled gracefully. Keeping on the defensive will ensure robust and high quality code.
+
+## Array bounds ##
+Never assume that an array index will be valid. For example:
+
+    local array<int> A;
+    local int j;
+
+    j = Foo();
+
+    Bar(A[j]);
+
+In this case, if `Foo` returns an integer that is not a valid index into the `A` array, an error will be thrown.
+
+To avoid this situation, this following method is preferred:
+
+    j = Foo();
+
+    if (j >= 0 && j < A.Length)
+    {
+        Bar(A[j]);
+    }
+
+## Casting ##
+When casting an object, *always* ensure that the result of a cast is not used before being checked against `none`. For example:
+
+    if (DHPawn(Owner).IsSpawnProtected())
+    {
+        DHPawn(Owner).Foo();
+        DHPawn(Owner).Bar = 42;
+    }
+
+In this case, if `Owner` is not a `DHPawn` or the underlying reference is `none`, the cast will fail, returning `none`. The script will attempt to run the `IsSpawnProtected` on a null instance of `DHPawn`, resulting in an accessed none error.
+
+To avoid this problem, check that result of the cast to ensure that it succeeded. If it succeeds, you may operate on the 
+
+It is also encouraged to avoid casting duplication (ie. casting the same object to another type multiple times within the same scope). If you have to use a casted value more than once, you should simply store the result of the cast in a `local` variable and reference that variable instead:
+
+    local DHPawn P;
+
+    P = DHPawn(Owner);
+
+    if (P != none && P.IsSpawnProtected())
+    {
+        P.Foo();
+        P.Bar = 42;
+    } 
+
 # Headers #
 
 All official Darkest Hour: Europe '44-'45 `*.uc` files should contain the following header:
