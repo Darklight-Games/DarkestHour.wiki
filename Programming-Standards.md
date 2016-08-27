@@ -120,9 +120,7 @@ When casting an object, *always* ensure that the result of a cast is not used be
 
 In this case, if `Owner` is not a `DHPawn` or the underlying reference is `none`, the cast will fail, returning `none`. The script will attempt to run the `IsSpawnProtected` on a null instance of `DHPawn`, resulting in an accessed none error.
 
-To avoid this problem, check that result of the cast to ensure that it succeeded. If it succeeds, you may operate on the 
-
-It is also encouraged to avoid casting duplication (ie. casting the same object to another type multiple times within the same scope). If you have to use a casted value more than once, you should simply store the result of the cast in a `local` variable and reference that variable instead:
+To avoid this problem, check that result of the cast to ensure that it succeeded:
 
     local DHPawn P;
 
@@ -133,6 +131,9 @@ It is also encouraged to avoid casting duplication (ie. casting the same object 
         P.Foo();
         P.Bar = 42;
     } 
+
+It is also encouraged to avoid casting duplication (ie. casting the same object to another type multiple times within the same scope). If you have to use a casted value more than once, you should simply store the result of the cast in a `local` variable and reference that variable instead.
+
 
 # Headers #
 
