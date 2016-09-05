@@ -82,3 +82,47 @@ This list of debug commands is not consolidated.
 * 4: Reset obstacles as though a new round has started
 
 ***
+
+**DebugSpawnBots** `(int Team, optional int Num, optional int Distance)`
+> * Team is 0 for axis, 1 for allies, 2 for both
+* Num is optional & limits the number of bots that will be spawned (if not entered, zero is passed & gets used to signify no limit on numbers)
+
+***
+
+**DebugHints**
+
+***
+
+**SoundPlay** `(string SoundName, optional float Volume)`
+> New debug exec to play a sound (playing sounds in RO editor often doesn't work, so this is just a way of trying out sounds)
+
+***
+
+**PlayerCollisionDebug**
+
+***
+
+**ClearLines**
+
+***
+
+**ClearArrows**
+
+***
+
+**LeaveBody** `(optional bool bKeepPRI)`
+
+***
+
+**FixPinHead**
+
+***
+
+**PossessBody**
+
+***
+
+///////////////////////////////////////////////////////////////////////////////////////
+//  *********************** VEHICLE DEBUG EXEC FUNCTIONS  *************************  //
+///////////////////////////////////////////////////////////////////////////////////////
+Matt!
