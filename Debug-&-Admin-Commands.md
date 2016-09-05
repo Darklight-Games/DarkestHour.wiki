@@ -1,5 +1,7 @@
 This list of debug commands is not consolidated.
 
+# Game Debug
+
 ***
 
 **DebugSetRoleLimit** `(int Team, int Index, int NewLimit)`
@@ -48,5 +50,35 @@ This list of debug commands is not consolidated.
 ***
 
 **MidGameVote**
+
+***
+
+# Player Debug
+
+***
+
+**BehindView** `(bool B)`
+
+***
+
+**DebugLockWeapons** `(int Seconds)`
+
+***
+
+**FOV** `(float F)`
+
+***
+
+**DoLog** `(string LogMessage)`
+> New debug exec for an easy way to write to log in-game, on both server & client in multi-player
+
+***
+
+**DebugObstacles** `(optional int Option)`
+> 0: Make all obstacles intact
+1: Clear all obstacles
+2: Randomly make all obstacles intact or cleared (50/50 chance)
+3: Print out the amount number of obstacles
+4: Reset obstacles as though a new round has started
 
 ***
