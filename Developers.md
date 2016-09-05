@@ -3,7 +3,7 @@
 * [[Programming Standards]]
 * [[Development Pipeline]]
 
-# Debug & Commands
+# Debug
 * [[Debug & Admin Commands]]
 
 # Mutators
