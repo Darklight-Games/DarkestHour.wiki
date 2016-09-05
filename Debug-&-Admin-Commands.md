@@ -75,7 +75,7 @@ This list of debug commands is not consolidated.
 ***
 
 **DebugObstacles** `(optional int Option)`
-* 0: Make all obstacles intact
+> * 0: Make all obstacles intact
 * 1: Clear all obstacles
 * 2: Randomly make all obstacles intact or cleared (50/50 chance)
 * 3: Print out the amount number of obstacles
