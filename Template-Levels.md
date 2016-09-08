@@ -15,8 +15,4 @@ Template levels speed up the time required to create a new map. They are useful 
 
 **Description:** For creating new Normandy or summer/hedge maps.  Comes with palette of common summer assets.
 
-**Download:** 
-
-1. Click: https://drive.google.com/open?id=0B5vIgkJfdzldSktSa0V4bW9wWHM
-1. Click the download icon at the top right.  Save-as
-1. Extract to your DarkestHour/Maps folder
+**Download:** https://drive.google.com/open?id=0B5vIgkJfdzldSktSa0V4bW9wWHM
