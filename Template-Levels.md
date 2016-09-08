@@ -1,4 +1,3 @@
-## Templates Levels
 Template levels speed up the time required to create a new map. They are useful in that, they have most things already setup to begin working on the design of the level. For example, they have a terrain, sky box, black room, fog, and even a palette of statics. They can make it easier for both new and experienced levelers to create new maps.
 
 ### How to use a template level
@@ -6,3 +5,7 @@ Template levels speed up the time required to create a new map. They are useful 
 1.     Open the level in the editor
 1.     Immediately save-as to any name of your choice (should start with "DH-")
 1.     Begin working on your level, the template will remain so you can reuse it
+
+# Available Templates
+
+## Template_Normandy
