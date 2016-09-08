@@ -1,4 +1,4 @@
-# Guides for developer version
+# Guides for developer setup and workflow
 * [[Development Environment Installation]]
 * [[Programming Standards]]
 * [[Development Pipeline]]
