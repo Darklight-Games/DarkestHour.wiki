@@ -9,6 +9,10 @@ Template levels speed up the time required to create a new map. They are useful 
 # Available Templates
 
 ## Template_Normandy
+![Template Normandy Screen](https://s17.postimg.org/4dh55agvj/Template_Normandy.jpg)
+
 **Terrain Size:** 65536x65536 UUs
+
 **Description:** For creating new Normandy or summer/hedge maps.  Comes with palette of common summer assets.
+
 **Download:** ...
