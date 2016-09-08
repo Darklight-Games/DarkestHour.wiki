@@ -6,7 +6,7 @@
 # Leveling
 * [[SDK Setup]]
 * [[Leveling Standards]]
-* [[Templates]]]
+* [[Templates]]
 
 # Debug
 * [[Debug & Admin Commands]]
