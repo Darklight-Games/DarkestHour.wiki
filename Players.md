@@ -12,25 +12,28 @@
 [[Crewman]]
 
 # Weapons
-[[US Weapons]]
-[[UK Weapons]]
-[[RU Weapons]]
+[[US Weapons]] |
+[[UK Weapons]] |
+[[RU Weapons]] |
 [[GE Weapons]]
 
 # Equipment
-[[Explosives]]
-[[Tools]]
+[[Explosives]] |
+[[Tools]] |
 
 # Vehicles
-[[US Vehicles]]
-[[UK Vehicles]]
-[[RU Vehicles]]
-[[GE Vehicles]]
+[[US Vehicles]] |
+[[UK Vehicles]] |
+[[RU Vehicles]] |
+[[GE Vehicles]] |
 
 # Game Types
 [[Push]]
+
 [[Attrition]]
+
 [[Advance]]
+
 [[Search & Destroy]]
 
 # Maps
