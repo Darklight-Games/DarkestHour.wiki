@@ -28,12 +28,10 @@
 [[GE Vehicles]] |
 
 # Game Types
-[[Push]]
-
-[[Attrition]]
-
-[[Advance]]
-
+[[Game Type Overview]] |
+[[Push]] | 
+[[Attrition]] |
+[[Advance]] |
 [[Search & Destroy]]
 
 # Maps
