@@ -16,15 +16,11 @@ We use Python to supplement our build process.
 
 1. Download and install the [Python 2.7.6](https://www.python.org/download/releases/2.7.6/) installer.
 1. Open **System Information** by pressing <kbd>⌘</kbd>+<kbd>Pause</kbd>.
-2. Select **Advanced system settings**.
-3. Select **Environment Variables...**.
-8. Under **System variables**, double click the variable **Path**.
-
-*Be extremely careful here, copy your entire path and paste to a notepad, so if you mess up it is easy to restore*
-
-*Make sure you append, which means add to the end of the current path*
-10. For **Variable value**, append the path to your Python directory (eg. `;C:\Python27`)
-7. Select **OK**.
+1. Select **Advanced system settings**.
+1. Select **Environment Variables...**.
+1. Under **System variables**, double click the variable **Path**.  **Be extremely careful now, make sure you append, which means add to the end of the current path.  Perhaps copy your entire path and paste to a notepad, so if you mess up it is easy to restore.**
+1. For **Variable value**, append the path to your Python directory (eg. `;C:\Python27`)
+1. Select **OK**.
 
 # Install Git for Windows #
 
