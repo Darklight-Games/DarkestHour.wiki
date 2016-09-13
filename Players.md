@@ -4,11 +4,11 @@
 [[Settings]]
 
 # Roles
-[[Rifleman]]
-[[Assault]]
-[[Light Machine-Gunner]]
-[[Machine-Gunner]]
-[[Sniper]]
+[[Rifleman]] |
+[[Assault]] |
+[[Light Machine-Gunner]] |
+[[Machine-Gunner]] |
+[[Sniper]] |
 [[Crewman]]
 
 # Weapons
