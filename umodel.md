@@ -17,7 +17,7 @@ While not technically necessary, it's also recommended to add the `umodel` path 
 Below is an example of how to use `umodel` to extract all Tiger Tank assets (meshes, animations, textures etc.).
 
     cd %RODIR%
-    umodel -export DarkestHourDev/Animations/DH_TigerTank_anm -out=DH_TigerTank_anm
+    umodel -export DarkestHourDev/Animations/DH_TigerTank_anm.ukx -out=DH_TigerTank_anm
 
 Always make sure that the current working directory is `%RODIR%`, otherwise `umodel` will not be able to export assets referenced by the package being exported.
 
