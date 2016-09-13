@@ -19,6 +19,8 @@ We use Python to supplement our build process.
 2. Select **Advanced system settings**.
 3. Select **Environment Variables...**.
 8. Under **System variables**, double click the variable **Path**.
+*Be extremely careful here, copy your entire path and paste to a notepad, so if you mess up it is easy to restore*
+*Make sure you append, which means add to the end of the current path*
 10. For **Variable value**, append the path to your Python directory (eg. `;C:\Python27`)
 7. Select **OK**.
 
