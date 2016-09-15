@@ -1,4 +1,4 @@
-This guide will step you through the process of configuring your newly setup Darkest Hour: Europe 44'-45' server.
+This guide will step you through the process of configuring your newly set up Darkest Hour: Europe 44'-45' server.
 
 ## Editing the `DarkestHour.ini` file
 Most configuration will be done by editing `<INSTALL_DIR>\DarkestHour\System\DarkestHour.ini` and can be done in any text editor.
