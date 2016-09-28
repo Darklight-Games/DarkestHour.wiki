@@ -16,13 +16,11 @@ We use Python to supplement our various build processes.
 1. Download and run the [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) installer.
 1. During the installation, set **Add python.exe to Path** to **Will be installed on local drive** when prompted.
 
-# Install Git for Windows #
+# Install Git #
 
 1. Download and run the [Git for Windows](http://msysgit.github.io/) installer.
 2. During the installation, check **Use Git from the Windows Command Prompt** when prompted.
-
-# Install Git LFS (Large File Storage)
-1. Follow the instructions posted on [Installing Git Large File Storage](https://help.github.com/articles/installing-git-large-file-storage/)
+3. [Install Git Large File Storage](https://help.github.com/articles/installing-git-large-file-storage/).
 
 # Clone Repository #
 
@@ -39,4 +37,4 @@ rmdir /s /q tmp
 ```
 
 # Done!
-Nice work! You're now ready to work with DarkestHourDev! Have a read on how to launch the game and the editor.
+Nice work! You're now ready to work with DarkestHourDev!
