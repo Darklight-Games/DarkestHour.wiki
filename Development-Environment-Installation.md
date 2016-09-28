@@ -10,16 +10,11 @@ This guide will walk you through the steps needed to install the development env
 2. Select **Library**, then **Tools**.
 3. Double-click **RedOrchestra SDK Beta** and install it.
 
-# Install Python #
+# Install Python 2.7.x#
 We use Python to supplement our build process.
 
-1. Download and install the [Python 2.7.6](https://www.python.org/download/releases/2.7.6/) installer.
-1. Open **System Information** by pressing <kbd>⌘</kbd>+<kbd>Pause</kbd>.
-1. Select **Advanced system settings**.
-1. Select **Environment Variables...**.
-1. Under **System variables**, double click the variable **Path**. *Be extremely careful now, make sure you append, which means add to the end of the current path.  Perhaps copy your entire path and paste to a notepad, so if you mess up it is easy to restore.*
-1. For **Variable value**, append the path to your Python directory (eg. `;C:\Python27`)
-1. Select **OK**.
+1. Download and the [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) installer.
+1. During the installation, set **Add python.exe to Path** to **Will be installed on local drive** when prompted.
 
 # Install Git for Windows #
 
