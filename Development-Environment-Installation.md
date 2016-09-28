@@ -4,7 +4,7 @@ This guide will walk you through the steps needed to install the development env
 
 # Prerequisites
 * This guide assumes that you already have [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
-* Make sure to have enough disk space 8gb minimum on the drive you have RO installed to
+* Make sure to have at least **8GB** of free disk space on the drive that Steam is installed on.
 
 # Install Red Orchestra SDK
 
