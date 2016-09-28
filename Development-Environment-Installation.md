@@ -11,7 +11,7 @@ This guide will walk you through the steps needed to install the development env
 3. Double-click **RedOrchestra SDK Beta** and install it.
 
 # Install Python 2.7#
-We use Python to supplement our build process.
+We use Python to supplement our various build processes.
 
 1. Download and the [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) installer.
 1. During the installation, set **Add python.exe to Path** to **Will be installed on local drive** when prompted.
