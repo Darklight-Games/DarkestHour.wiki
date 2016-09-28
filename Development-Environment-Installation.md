@@ -1,9 +1,7 @@
 This guide will walk you through the steps needed to install the development environment on your Windows machine.
 
-## Follow each step carefully! Do exactly what it says, otherwise you'll be sorry
-
 # Prerequisites
-* This guide assumes that you already have [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
+* You must have [Steam](http://store.steampowered.com) and [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
 * Make sure to have at least **8GB** of free disk space on the drive that Steam is installed on.
 
 # Install Red Orchestra SDK
