@@ -1,0 +1,47 @@
+These tips are targeted for any leveler, new or veteran. Even the most experienced can learn new things.  I still learn things about the editor I have never learned.
+
+1. Save and save often.  Did you know there is an auto-save feature in the SDK?
+
+2. Ever wonder what events and tags are or mean?  
+
+3. Using the measuring tool
+
+4. The basics of selecting actors
+
+5. How to work with BSP
+
+6. BSP build order and its importance
+
+7. Terrain editing, do's and don'ts of terrain
+
+8. Lighting basics
+
+9. Matching static mesh lighting to terrain (Foxholes, trenches, etc)
+
+10. Groups how they work, their problems, and why you should use them
+
+11. Saving, building, and revisions
+
+12. Location, location, location
+
+13. Movement, navigation, and speed
+
+14. Collision and its importance
+
+15. Your a poet and didn't know it!
+
+16. Keep lists, notes, and use it to motivate you (Finish Him!)
+
+17. Fog and cull distance
+
+18. Mass actor rotation from their origin
+
+19. Terrain actor editing
+
+20. Spectator cams and the eye
+
+21. Portals, anti-portals, bsp, net cuts, and the devil
+
+22. Collision radius and height
+
+23. Blocking volumes and how to prevent players from getting stuck
