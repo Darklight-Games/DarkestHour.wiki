@@ -6,6 +6,7 @@
 # Leveling
 * [[SDK Setup]]
 * [[Leveling Standards]]
+* [[Leveling Tips]]
 * [[Template Levels]]
 
 # Debug
