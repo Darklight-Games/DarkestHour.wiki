@@ -4,6 +4,7 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 https://www.youtube.com/watch?v=uFcQcBkLJ58
 
 2. Ever wonder what events and tags are or mean?  
+https://www.youtube.com/watch?v=xGelvSS4-T8
 
 3. Using the measuring tool
 
