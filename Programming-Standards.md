@@ -6,6 +6,10 @@
 
 The reason for this is that different programs and platforms handle and display tabs differently, meaning a space is always a space, but a tab is not always a tab!
 
+# Indentation
+
+Keeping indentation consistent, while syntactically irrelevant, [is highly important for maintaining readability](http://jorendorff.blogspot.ca/2012/01/why-do-we-indent-code.html).
+
 # Braces #
 
 Braces should always appear around any scope change, with each brace being on a separate line.
