@@ -9,9 +9,11 @@ https://www.youtube.com/watch?v=xGelvSS4-T8
 **3. Using the measuring tool**  
 https://www.youtube.com/watch?v=d8QMyl1xs40
 
-4. The basics of selecting actors
+**4. The basics of selecting actors**  
+*Link Unavailable*
 
-5. How to work with BSP
+**5. How to work with BSP**  
+*Link Unavailable*
 
 6. BSP build order and its importance
 
