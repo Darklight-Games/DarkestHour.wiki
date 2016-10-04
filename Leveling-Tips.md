@@ -6,8 +6,7 @@ https://www.youtube.com/watch?v=uFcQcBkLJ58
 2. Ever wonder what events and tags are or mean?  
 https://www.youtube.com/watch?v=xGelvSS4-T8
 
-3. Using the measuring tool
-
+3. Using the measuring tool, there is one?
 https://youtu.be/d8QMyl1xs40
 
 4. The basics of selecting actors
