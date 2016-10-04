@@ -3,11 +3,11 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 **1. [Auto Save Feature](https://www.youtube.com/watch?v=uFcQcBkLJ58)**  
 *Save and save often.  Did you know there is an auto-save feature in the SDK?*  
 
-**2. Ever wonder what events and tags are or mean?**  
-https://www.youtube.com/watch?v=xGelvSS4-T8
+**2. [Events, Tags, and Names](https://www.youtube.com/watch?v=xGelvSS4-T8)**  
+*Ever wonder what events work, what tags are, and how to change the object name?*
 
-**3. Using the measuring tool**  
-https://www.youtube.com/watch?v=d8QMyl1xs40
+**3. [Measuring Tool](https://www.youtube.com/watch?v=d8QMyl1xs40)**  
+*Using the measuring tool*
 
 **4. The basics of selecting actors**  
 https://www.youtube.com/watch?v=SZ_16Lqpa0s
