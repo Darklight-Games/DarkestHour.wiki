@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=uFcQcBkLJ58
 https://www.youtube.com/watch?v=xGelvSS4-T8
 
 3. Using the measuring tool 
-https://youtu.be/d8QMyl1xs40
+https://www.youtube.com/watch?v=d8QMyl1xs40
 
 4. The basics of selecting actors
 
