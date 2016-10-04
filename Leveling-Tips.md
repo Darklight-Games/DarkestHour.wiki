@@ -2,7 +2,6 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 
 **1. [Auto Save Feature](https://www.youtube.com/watch?v=uFcQcBkLJ58)**  
 *Save and save often.  Did you know there is an auto-save feature in the SDK?*  
-https://www.youtube.com/watch?v=uFcQcBkLJ58
 
 **2. Ever wonder what events and tags are or mean?**  
 https://www.youtube.com/watch?v=xGelvSS4-T8
