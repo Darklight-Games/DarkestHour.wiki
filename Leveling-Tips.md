@@ -9,8 +9,8 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 **3. [Measuring Tool](https://www.youtube.com/watch?v=d8QMyl1xs40)**  
 *Using the measuring tool*
 
-**4. The basics of selecting actors**  
-https://www.youtube.com/watch?v=SZ_16Lqpa0s
+**4. [Selecting Actors](https://www.youtube.com/watch?v=SZ_16Lqpa0s)**  
+*The basics of selecting actors*
 
 **5. How to work with BSP**  
 *Link Unavailable*
