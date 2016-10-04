@@ -12,8 +12,8 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 **4. [Selecting Actors](https://www.youtube.com/watch?v=SZ_16Lqpa0s)**  
 *The basics of selecting actors*
 
-**5. How to work with BSP**  
-*Link Unavailable*
+**5. [Creating BSP](https://www.youtube.com/watch?v=r_O_5IEC_g4)**  
+*Creating basic BSP, manipulating it, and some rules to follow*
 
 **6. BSP build order and its importance**  
 *Link Unavailable*
