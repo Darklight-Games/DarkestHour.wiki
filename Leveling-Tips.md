@@ -15,38 +15,56 @@ https://www.youtube.com/watch?v=d8QMyl1xs40
 **5. How to work with BSP**  
 *Link Unavailable*
 
-6. BSP build order and its importance
+**6. BSP build order and its importance**  
+*Link Unavailable*
 
-7. Terrain editing, do's and don'ts of terrain
+**7. Terrain editing, do's and don'ts of terrain**  
+*Link Unavailable*
 
-8. Lighting basics
+**8. Lighting basics**  
+*Link Unavailable*
 
-9. Matching static mesh lighting to terrain (Foxholes, trenches, etc)
+**9. Matching static mesh lighting to terrain (Foxholes, trenches, etc)**  
+*Link Unavailable*
 
-10. Groups how they work, their problems, and why you should use them
+**10. Groups how they work, their problems, and why you should use them**  
+*Link Unavailable*
 
-11. Saving, building, and revisions
+**11. Saving, building, and revisions**  
+*Link Unavailable*
 
-12. Location, location, location
+**12. Location, location, location**  
+*Link Unavailable*
 
-13. Movement, navigation, and speed
+**13. Movement, navigation, and speed**  
+*Link Unavailable*
 
-14. Collision and its importance
+**14. Collision and its importance**  
+*Link Unavailable*
 
-15. Your a poet and didn't know it!
+**15. Your a poet and didn't know it!**  
+*Link Unavailable*
 
-16. Keep lists, notes, and use it to motivate you (Finish Him!)
+**16. Keep lists, notes, and use it to motivate you (Finish Him!)**  
+*Link Unavailable*
 
-17. Fog and cull distance
+**17. Fog and cull distance**  
+*Link Unavailable*
 
-18. Mass actor rotation from their origin
+**18. Mass actor rotation from their origin**  
+*Link Unavailable*
 
-19. Terrain actor editing
+**19. Terrain actor editing**  
+*Link Unavailable*
 
-20. Spectator cams and the eye
+**20. Spectator cams and the eye**  
+*Link Unavailable*
 
-21. Portals, anti-portals, bsp, net cuts, and the devil
+**21. Portals, anti-portals, bsp, net cuts, and the devil**  
+*Link Unavailable*
 
-22. Collision radius and height
+**22. Collision radius and height**  
+*Link Unavailable*
 
-23. Blocking volumes and how to prevent players from getting stuck
+**23. Blocking volumes and how to prevent players from getting stuck**  
+*Link Unavailable*
