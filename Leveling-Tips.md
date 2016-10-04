@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=xGelvSS4-T8
 https://www.youtube.com/watch?v=d8QMyl1xs40
 
 **4. The basics of selecting actors**  
-*Link Unavailable*
+https://www.youtube.com/watch?v=SZ_16Lqpa0s
 
 **5. How to work with BSP**  
 *Link Unavailable*
