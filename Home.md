@@ -4,4 +4,3 @@ This wiki is a **work in progress**. If you require more in-depth support, pleas
 
 * [[Server Administrators|Server-Administration]]
 * [[Developers]]
-* [[Players]]
