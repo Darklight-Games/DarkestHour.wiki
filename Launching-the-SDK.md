@@ -11,7 +11,7 @@ You should also have the [[RODIR Environment Variable]] defined on your machine.
 3. Double-click **Red Orchestra SDK Beta**.
 4. Click **Next**.
 
-The SDK will then install. Once it has been completed, continue to the next section.
+The SDK will then install. Once it has been installed, continue to the next section.
 
 # Create Shortcut
 To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need to create a shortcut to the Red Orchestra SDK and supply some special parameters so that it knows it is editing Darkest Hour and not Red Orchestra.
