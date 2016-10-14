@@ -6,7 +6,7 @@ Make sure you have [cloned the repository](https://github.com/DarklightGames/Dar
 While not technically necessary, it's also recommended to add the `umodel` path to your system `PATH` so that you can invoke `umodel.exe` from any directory:
 
 
-1. Open **System Information** by pressing *Windows + Pause*.
+1. Open **System Information** by pressing <kbd>⌘</kbd>+<kbd>Pause</kbd>.
 2. Select **Advanced system settings**.
 3. Select **Environment Variables...**.
 8. Under **System variables**, double click the variable **Path**.
