@@ -5,13 +5,11 @@
 # Programmers
 * [[Programming Standards]]
 * [[Creating a Mutator]]
+* [[Debug & Admin Commands]]
 
 # SDK
 * [[Leveling Tips]]
 * [[Template Levels]]
-
-# Debug
-* [[Debug & Admin Commands]]
 
 # Tools
 * [[make]]
