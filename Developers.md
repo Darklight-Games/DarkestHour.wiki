@@ -5,7 +5,6 @@
 
 # SDK
 * [[Launching the SDK]]
-* [[Leveling Standards]]
 * [[Leveling Tips]]
 * [[Template Levels]]
 
