@@ -21,6 +21,21 @@ To locate your Red Orchestra folder (commonly referred to as `RODIR` in this wik
 
 An [explorer](https://en.wikipedia.org/wiki/File_Explorer) window will be opened to your Red Orchestra folder (`RODIR`).
 
+# `RODIR` Environment Variable (optional)
+To make life simpler and to save you time, it is useful to store this directory as an [environment variable](https://en.wikipedia.org/wiki/Environment_variable#Windows) on your Windows machine so that the directory can be referred to easily in the future.
+
+To do this, perform the following steps:
+
+1. Press <kbd>⌘</kbd>+<kbd>Pause</kbd>.
+2. Click **Advanced System Settings**.
+3. From the **Advanced** tab, click **Environment Variables...**.
+4. Under the **User variables for <User Name>** group, press **New...**.
+5. For **Variable name**, input `RODIR`.
+6. For **Variable value**, input the full path to your Red Orchestra directory (eg. `C:\Program Files (x86)\Steam\steamapps\common\Red Orchestra`).
+7. Click **OK**.
+
+You now have an environment variable called `RODIR`. This allows you to substitute the literal path (eg. `C:\Program Files (x86)\Steam\steamapps\common\Red Orchestra`) with `%RODIR%` on the command-line [and other places](https://en.wikipedia.org/wiki/Environment_variable#Use_and_display).
+
 # Create Shortcut
 To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need to create a shortcut to the Red Orchestra SDK and supply some special parameters so that it knows it is editing Darkest Hour and not Red Orchestra.
 
