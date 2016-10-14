@@ -1,4 +1,4 @@
-To make life simpler and to save time, it is recommended that each developer store their Red Orchestra directory as an [environment variable](https://en.wikipedia.org/wiki/Environment_variable#Windows) on your Windows machine.
+To make life simpler and to save time, it is recommended that each developer store their Red Orchestra directory as an [environment variable](https://en.wikipedia.org/wiki/Environment_variable#Windows), `RODIR`, on their Windows machine.
 
 # Locating your Red Orchestra folder
 To locate your Red Orchestra folder, simply do the following:
