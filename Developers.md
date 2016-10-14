@@ -4,7 +4,7 @@
 * [[Development Pipeline]]
 
 # SDK
-* [[SDK Setup]]
+* [[Launching the SDK]]
 * [[Leveling Standards]]
 * [[Leveling Tips]]
 * [[Template Levels]]
