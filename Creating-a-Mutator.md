@@ -20,7 +20,7 @@ To create a mutator package, we must first create a folder in the Red Orchestra 
 Now your package folder is set up. Simple, right? Now we need to add some code so our mutator will do something!
 
 # Adding the code
-Create a file called `MyMutator.uc` inside the `<RODIR>/MyMutator/Classes` directory. This will be the primary file for your mutator.
+Create a file called `MyMutator.uc` inside the `%RODIR%/MyMutator/Classes` directory. This will be the primary file for your mutator.
 
 Once the file is created, copy and paste the the code below into `MyMutator.uc` and save it.
 
@@ -41,9 +41,9 @@ Now that we've got our mutator package created and some code to execute, we need
 
 The first thing we need to do is to add the name of our package to a list of packages to be compiled.
 
-The file we need to edit is `<RODIR>/DarkestHourDev/System/DarkestHourDev.ini`.
+The file we need to edit is `%RODIR%/DarkestHourDev/System/DarkestHourDev.ini`.
 
-> `DarkestHourDev.ini` does not exist if you have not run DarkestHourDev before. To run `DarkestHourDev`, use the batch file located at `<RODIR>/System/DarkestHourDev.bat`.
+> `DarkestHourDev.ini` does not exist if you have not run DarkestHourDev before. To run `DarkestHourDev`, use the batch file located at `%RODIR%/System/DarkestHourDev.bat`.
 
 Open `DarkestHourDev.ini` in any text editor and search for `EditPackages`. You should see the following:
 
