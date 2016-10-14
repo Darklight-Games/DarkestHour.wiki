@@ -5,7 +5,6 @@
 # Programmers
 * [[Programming Standards]]
 * [[Creating a Mutator]]
-* [[Debug & Admin Commands]]
 
 # SDK
 * [[Leveling Tips]]
