@@ -1,5 +1,6 @@
 # Prerequisites
 * You must be a Windows user, as the SDK is only available on the Windows platform.
+* You must have [Steam](http://store.steampowered.com) and [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
 * You must have the [[RODIR Environment Variable]] defined on your machine.
 
 # Installation
