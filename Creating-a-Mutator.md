@@ -69,4 +69,4 @@ In order to compile your mutator, add the following line after the last `EditPac
 
 Now we're ready to compile! To compile the mutator, execute the following batch file:
 
-    <RODIR>\tools\make\make.bat
+    %RODIR%\tools\make\make.bat
