@@ -1,18 +1,17 @@
-# Guides for developer setup and workflow
+# Getting Started
 * [[Development Environment Installation]]
-* [[Programming Standards]]
 * [[Development Pipeline]]
 
+# Programmers
+* [[Programming Standards]]
+* [[Creating a Mutator]]
+
 # SDK
-* [[SDK Installation]]
 * [[Leveling Tips]]
 * [[Template Levels]]
 
 # Debug
 * [[Debug & Admin Commands]]
-
-# Mutators
-* [[Creating a Mutator]]
 
 # Tools
 * [[make]]
