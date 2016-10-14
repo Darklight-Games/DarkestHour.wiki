@@ -3,7 +3,7 @@ This guide assumes that you are a *community developer* looking to launch the ed
 # Prerequisites
 You must be a Windows user, as the SDK is only available on the Windows platform.
 
-You must also have the [`RODIR` environment variable]() defined on your machine.
+You must also have the [`RODIR` environment variable](https://github.com/DarklightGames/DarkestHour/wiki/RODIR-Environment-Variable) defined on your machine.
 
 # Installation
 1. Open Steam.
