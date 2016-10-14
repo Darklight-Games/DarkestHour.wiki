@@ -3,7 +3,7 @@ This guide assumes that you are a *community developer* looking to launch the ed
 # Prerequisites
 You must be a Windows user, as the SDK is only available on the Windows platform.
 
-You should also have the [[RODIR Environment Variable]] defined on your machine.
+To follow this guide to the letter, you must also have the [[RODIR Environment Variable]] defined on your machine.
 
 # Installation
 1. Open Steam.
