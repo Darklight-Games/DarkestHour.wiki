@@ -1,9 +1,6 @@
-This guide assumes that you are a *community developer* looking to launch the editor for the live version of Darkest Hour: Europe '44-'45.
-
 # Prerequisites
-You must be a Windows user, as the SDK is only available on the Windows platform.
-
-To follow this guide to the letter, you must also have the [[RODIR Environment Variable]] defined on your machine.
+* You must be a Windows user, as the SDK is only available on the Windows platform.
+* You must have the [[RODIR Environment Variable]] defined on your machine.
 
 # Installation
 1. Open Steam.
