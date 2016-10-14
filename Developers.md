@@ -3,6 +3,7 @@
 * [[Development Pipeline]]
 
 # Programmers
+* [[WOTgreal Installation]]
 * [[Programming Standards]]
 * [[Creating a Mutator]]
 
