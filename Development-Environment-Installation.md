@@ -1,14 +1,8 @@
 This guide will walk you through the steps needed to install the development environment on your Windows machine.
 
 # Prerequisites
-* You must have [Steam](http://store.steampowered.com) and [Red Orchestra: Ostfront 41-45](http://store.steampowered.com/app/1200/) installed on your system.
+* You must have completed the [[SDK Installation]].
 * Make sure to have at least **8GB** of free disk space on the drive that Steam is installed on.
-
-# Install Red Orchestra SDK
-
-1. Open Steam.
-2. Select **Library**, then **Tools**.
-3. Double-click **RedOrchestra SDK Beta** and install it.
 
 # Install Python 2.7#
 We use Python to supplement our various build processes.
