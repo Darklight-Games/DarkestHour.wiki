@@ -12,4 +12,6 @@ You must have [Red Orchestra: Ostfront](http://store.steampowered.com/app/1200/)
 5. From the **Select the beta you would like to opt into** drop-down, select **beta - Public beta branch**.
 6. Click **Close**.
 
+> NOTE: In order to switch your game back to the live version, you must select **NONE - Opt out of all beta programs**.
+
 ![](http://i.imgur.com/6zRQy42.gif)
