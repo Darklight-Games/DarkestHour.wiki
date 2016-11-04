@@ -4,6 +4,8 @@ The beta version of Darkest Hour: Europe '44-'45 can be acquired through Steam.
 You must have [Red Orchestra: Ostfront](http://store.steampowered.com/app/1200/) and [Darkest Hour: Europe '44-'45](http://store.steampowered.com/app/1280) installed on [Steam](http://store.steampowered.com/).
 
 # Getting Started
+
+## Install `beta` build
 1. Open Steam.
 2. Locate **Darkest Hour: Europe '44-'45** in your **Games** list.
 3. Right-click "**Darkest Hour: Europe '44-'45** then select **Properties**.
