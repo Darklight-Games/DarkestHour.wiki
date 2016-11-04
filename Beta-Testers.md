@@ -10,3 +10,5 @@ You must have [Red Orchestra: Ostfront](http://store.steampowered.com/app/1200/)
 4. Select the **Betas** tab.
 5. From the **Select the beta you would like to opt into** drop-down, select **beta - Public beta branch**.
 6. Click **Close**.
+
+![](http://i.imgur.com/6zRQy42.gif)
