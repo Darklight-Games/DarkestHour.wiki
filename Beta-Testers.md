@@ -1,6 +1,6 @@
 The public beta version of Darkest Hour: Europe '44-'45 can be acquired through Steam.
 
-## Install `beta` build
+# How do I install the public beta build?
 1. Open Steam.
 2. Locate **Darkest Hour: Europe '44-'45** in your **Games** list.
 3. Right-click "**Darkest Hour: Europe '44-'45** then select **Properties**.
@@ -12,6 +12,6 @@ The public beta version of Darkest Hour: Europe '44-'45 can be acquired through 
 
 ![](http://i.imgur.com/6zRQy42.gif)
 
-## How do I play?
+# How do I play the beta build?
 1. Run **Darkest Hour: Europe '44-'45** from Steam as normal.
 2. Click **Join Test Server**.
