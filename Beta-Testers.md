@@ -1,8 +1,5 @@
 The public beta version of Darkest Hour: Europe '44-'45 can be acquired through Steam.
 
-## When is the next public beta test scheduled?
-Public beta test events can be found on the Darkest Hour: Europe '44-'45 Test Team [event page](http://steamcommunity.com/groups/darkesthourtestteam/events).
-
 ## How do I install the public beta build?
 1. Open Steam.
 2. Locate **Darkest Hour: Europe '44-'45** in your **Games** list.
@@ -18,3 +15,6 @@ Public beta test events can be found on the Darkest Hour: Europe '44-'45 Test Te
 ## How do I play the beta build?
 1. Run **Darkest Hour: Europe '44-'45** from Steam.
 2. Click **Join Test Server**.
+
+## When is the next public beta test scheduled?
+Public beta test events can be found on the Darkest Hour: Europe '44-'45 Test Team [event page](http://steamcommunity.com/groups/darkesthourtestteam/events).
