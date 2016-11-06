@@ -15,3 +15,7 @@ You must have [Red Orchestra: Ostfront](http://store.steampowered.com/app/1200/)
 > NOTE: In order to switch your game back to the live version, you must select **NONE - Opt out of all beta programs**.
 
 ![](http://i.imgur.com/6zRQy42.gif)
+
+## How do I play?
+1. Run **Darkest Hour: Europe '44-'45** from Steam as normal.
+2. Click **Join Test Server**.
