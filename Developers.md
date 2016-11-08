@@ -10,6 +10,7 @@
 
 # Levelers
 * [[SDK Installation]]
+* [[SDK Troubleshooting]]
 * [[Leveling Tips]]
 * [[Template Levels]]
 
