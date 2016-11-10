@@ -9,7 +9,7 @@ To locate your Red Orchestra folder, simply do the following:
 4. Select the **Local Files** tab.
 5. Click **Browse Local Files...**.
 
-An [explorer](https://en.wikipedia.org/wiki/File_Explorer) window will be opened to your Red Orchestra folder (`RODIR`).
+An [explorer](https://en.wikipedia.org/wiki/File_Explorer) window will be opened to your Red Orchestra folder (eg. `C:\Program Files (x86)\Steam\steamapps\common\Red Orchestra`).
 
 # Create `RODIR` Environment Variable
 
