@@ -22,7 +22,7 @@ We use Python to supplement our various build processes.
 2. Enter the following commands, hitting <kbd>Enter</kbd> after each line:
 
 ```
-cd "%RODIR%"
+cd /d "%RODIR%"
 git clone https://github.com/DarklightGames/DarkestHour.git tmp
 xcopy tmp . /e /h /y
 rmdir /s /q tmp
