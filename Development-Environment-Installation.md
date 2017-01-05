@@ -26,6 +26,7 @@ cd /d "%RODIR%"
 git clone https://github.com/DarklightGames/DarkestHour.git tmp
 xcopy tmp . /e /h /y
 rmdir /s /q tmp
+git lfs install
 ```
 
 # Done!
