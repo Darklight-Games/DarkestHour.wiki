@@ -17,3 +17,6 @@
 # Tools
 * [[make]]
 * [[umodel]]
+
+# Continuous Integration
+* [[Jenkins Installation]]
