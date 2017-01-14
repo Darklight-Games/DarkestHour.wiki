@@ -12,6 +12,7 @@
 * [[SDK Installation]]
 * [[SDK Troubleshooting]]
 * [[Leveling Tips]]
+* [[Leveling Reference Sheet]]
 * [[Template Levels]]
 
 # Tools
