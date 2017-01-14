@@ -16,3 +16,13 @@ Template levels speed up the time required to create a new map. They are useful 
 **Description:** For creating new Normandy or summer/hedge maps.  Comes with palette of common summer assets.
 
 **Download:** https://drive.google.com/open?id=0B5vIgkJfdzldSktSa0V4bW9wWHM
+
+
+## Template_BelgiumForest
+![Template BelgiumForest Screen](https://s27.postimg.org/9d66wdqpf/Belgium_Forest.jpg)
+
+**Terrain Size:** 65536x65536 UUs (1086x1086 meters)
+
+**Description:** For creating new post Normandy forest maps (Non-snow Belgium Forests).  Comes with palette of higher quality trees, recommended to keep fog values moderately low.
+
+**Download:** https://drive.google.com/open?id=0B5vIgkJfdzldSktSa0V4bW9wWHM
