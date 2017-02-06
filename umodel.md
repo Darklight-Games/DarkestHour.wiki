@@ -21,7 +21,7 @@ Below is an example of how to use `umodel` to extract all Tiger Tank assets (mes
 
 Always make sure that the current working directory is `%RODIR%`, otherwise `umodel` will not be able to export assets referenced by the package being exported.
 
-Use of the `-out` option is recommended to keep exported assets contained in a common folder. Without it, exported assets will end up scattered in %RODIR%.
+Use of the `-out` option is recommended to keep exported assets contained in a common folder. Without it, exported assets will end up scattered in `%RODIR%`.
 
 # Help
 
