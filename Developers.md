@@ -4,7 +4,6 @@
 
 # Programmers
 * [[WOTgreal Installation]]
-* [[Getting Started with WOTgreal]]
 * [[Programming Standards]]
 * [[Creating a Mutator]]
 
