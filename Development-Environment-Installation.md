@@ -24,10 +24,12 @@ We use Python to supplement our various build processes.
 
 ```
 cd /d "%RODIR%"
+git lfs install --skip-smudge
 git clone https://github.com/DarklightGames/DarkestHour.git tmp
 xcopy tmp . /e /h /y
 rmdir /s /q tmp
 git lfs pull
+git lfs install --force
 ```
 
 # Done!
