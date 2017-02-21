@@ -7,11 +7,11 @@
 ```
 **Crouching Weapon Rest Height:**
 
-```64uu```
+`64uu`
 
 **Standing Weapon Rest Height:**
 
-```96uu```
+`96uu`
 
 **Common Room Heights:**
 ```
