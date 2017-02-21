@@ -1,13 +1,11 @@
 # Travel/Go/Viewport Position command #
 
 ```
-#!unrealscript
-
 JUMPTO X, Y, Z
 ```
 
 Example:
-"JUMPTO -10185, 8791, -627"
+"JUMPTO -10185.0, 8791.0, -627.0"
 
 *NOTE*
 You must have spaces after the commas or else it'll take you to some random location
