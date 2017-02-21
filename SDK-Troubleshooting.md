@@ -1,3 +1,17 @@
+# Travel/Go/Viewport Position command #
+
+```
+#!unrealscript
+
+JUMPTO X, Y, Z
+```
+
+Example:
+"JUMPTO -10185, 8791, -627"
+
+*NOTE*
+You must have spaces after the commas or else it'll take you to some random location
+
 # The static 'myLevel' package is showing many statics that aren't even used in the level. #
 
 This is an issue with naming of textures.  You likely have a terrain layer or a texture named the same as an actor, static, or something else in the level.  For example: I once had the height map layer named the same as the terrain actor, which caused me a huge headache on why the myLevel package was bugging out.  This might also be true for naming of any type of asset, not just textures.
