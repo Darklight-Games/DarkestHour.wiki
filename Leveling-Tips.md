@@ -22,6 +22,13 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 *Creating an overview like the official maps using a Photoshop template file here:*
 https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 
+**8. [BSP Cuts and Optimization](https://www.youtube.com/watch?v=4oCA7MarrJo)**    
+*Some info on BSP cuts, build process, why important to keep BSP simple, optimizing resource usage, and fixing HoM issues*
+
+
+
+
+
 **7. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
 
