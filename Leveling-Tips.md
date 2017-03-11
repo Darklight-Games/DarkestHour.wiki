@@ -18,6 +18,10 @@ These tips are targeted for any leveler, new or veteran. Even the most experienc
 **6. [Build Order](https://www.youtube.com/watch?v=GBDCqWrhRqI)**  
 *BSP build order and its importance*
 
+**7. [Creating An Overview](https://www.youtube.com/watch?v=S06y8GIRk8w)**
+*Creating an overview like the official maps using a Photoshop template file here:*
+https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
+
 **7. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
 
