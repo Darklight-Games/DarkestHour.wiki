@@ -22,7 +22,7 @@ The new `constructor` syntax allows the specification of a function that will be
 
     var string Bar;
 
-    constructor Foo(string Bar)
+    constructor(string Bar)
     {
         self.Bar = Bar;
     }
