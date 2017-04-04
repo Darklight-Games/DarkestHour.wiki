@@ -5,7 +5,7 @@ This guide will walk you through the steps needed to install the development env
 * You must have completed the [[SDK Installation]].
 * Make sure to have at least **8GB** of free disk space on the drive that Steam is installed on.
 
-# Install Python 2.7#
+# Install Python 2.7
 We use Python to supplement our various build processes.
 
 1. Download and run the [Python 2.7.12](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) installer.
