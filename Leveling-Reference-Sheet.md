@@ -23,13 +23,13 @@
 # SDK Shortcuts: #
 | Shortcut | Action | Notes |
 |--------------------|------------------------------------------------------|-----------------------------|
-| O | Toggle rendering of volumes |  |
-| F | Toggle rendering of fog |  |
-| K | Toggle rendering of sky portal |  |
-| Alt+Right Click | Set active texture to selected face's texture |  |
-| Alt+Left Click | Apply active texture to selected face |  |
-| Ctrl+Alt+Shift | Band select tool | Orthographic viewports only |
-| Ctrl+W | Duplicate selected actor(s) |  |
-| Shift+B | Select all faces of the currently selected brush(es) |  |
-| Shift+Middle Click | Ruler tool | Orthographic viewports only |
+| `O` | Toggle rendering of volumes |  |
+| `F` | Toggle rendering of fog |  |
+| `K` | Toggle rendering of sky portal |  |
+| `Alt`+`Right Click` | Set active texture to selected face's texture |  |
+| `Alt`+`Left Click` | Apply active texture to selected face |  |
+| `Ctrl`+`Alt`+`Shift` | Band select tool | Orthographic viewports only |
+| `Ctrl`+`W` | Duplicate selected actor(s) |  |
+| `Shift`+`B` | Select all faces of the currently selected brush(es) |  |
+| `Shift`+`Middle Click` | Ruler tool | Orthographic viewports only |
 
