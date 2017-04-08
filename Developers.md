@@ -13,6 +13,7 @@
 * [[Leveling Tips]]
 * [[Leveling Reference Sheet]]
 * [[Template Levels]]
+* [[SDK Bugs]]
 
 # Tools
 * [[make]]
