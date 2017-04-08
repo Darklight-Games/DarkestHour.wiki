@@ -1,5 +1,7 @@
 The Red Orchestra SDK is a buggy piece of garbage that's prone to crashing frequently if you don't know what kinds of things to avoid. This page is for enumerating all the ways the SDK fails us every day.
 
-# Things that will crash the editor
+# Bugs
+* The SDK can sometimes initialize with a white space where the viewports are supposed to be. To fix this, go to `View`>`Viewports`>`Configure...` then click`OK`.
 
-* Undoing (`Ctrl`+`Z`) any action that involves a `Projector` actor.
+# Crashes
+* Undoing (`Ctrl`+`Z`) any action that involves a `Projector` actor will generate [this crash](https://gist.github.com/cmbasnett/91f46bf32fa50be400fcc8cf09d963be).
