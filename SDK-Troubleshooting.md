@@ -22,3 +22,6 @@ bLockLocation in the actor's Advanced property tab is true, you must set it to f
 
 This is a problem with the editor, you must use a script to adjust for the offset or move the actors by -32 uu in XYZ after pasting in.
 
+# Players are just randomly dying for no apparent reason in a certain spot #
+
+This could be several issues.  Kill-Z is a height at which pawns are killed, so check to make sure it is low enough in the zone info.  BSP brushes set to have invisible sides can slay nearby players.  Check for a physics volume, mine volume, or any nearby actors which can cause damage.
