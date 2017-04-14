@@ -25,57 +25,59 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **8. [BSP Cuts and Optimization](https://www.youtube.com/watch?v=4oCA7MarrJo)**    
 *Some info on BSP cuts, build process, why important to keep BSP simple, optimizing resource usage, and fixing HoM issues*
 
+**9. [Removing duplicates and cleaning the myLevel packages] (https://www.youtube.com/watch?v=mSk8JPtkRRs)**
+*How to convert myLevel assets (textures & statics) to official package assets (if they exist)*
 
 
 
 
-**7. Terrain editing, do's and don'ts of terrain**  
+**x. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
 
-**8. Lighting basics**  
+**x. Lighting basics**  
 *Link Unavailable*
 
-**9. Matching static mesh lighting to terrain (Foxholes, trenches, etc)**  
+**x. Matching static mesh lighting to terrain (Foxholes, trenches, etc)**  
 *Link Unavailable*
 
-**10. Groups how they work, their problems, and why you should use them**  
+**x. Groups how they work, their problems, and why you should use them**  
 *Link Unavailable*
 
-**11. Saving, building, and revisions**  
+**x. Saving, building, and revisions**  
 *Link Unavailable*
 
-**12. Location, location, location**  
+**x. Location, location, location**  
 *Link Unavailable*
 
-**13. Movement, navigation, and speed**  
+**x. Movement, navigation, and speed**  
 *Link Unavailable*
 
-**14. Collision and its importance**  
+**x. Collision and its importance**  
 *Link Unavailable*
 
-**15. Your a poet and didn't know it!**  
+**x. Your a poet and didn't know it!**  
 *Link Unavailable*
 
-**16. Keep lists, notes, and use it to motivate you (Finish Him!)**  
+**x. Keep lists, notes, and use it to motivate you (Finish Him!)**  
 *Link Unavailable*
 
-**17. Fog and cull distance**  
+**x. Fog and cull distance**  
 *Link Unavailable*
 
-**18. Mass actor rotation from their origin**  
+**x. Mass actor rotation from their origin**  
 *Link Unavailable*
 
-**19. Terrain actor editing**  
+**x. Terrain actor editing**  
 *Link Unavailable*
 
-**20. Spectator cams and the eye**  
+**x. Spectator cams and the eye**  
 *Link Unavailable*
 
-**21. Portals, anti-portals, bsp, net cuts, and the devil**  
+**x. Portals, anti-portals, bsp, net cuts, and the devil**  
 *Link Unavailable*
 
-**22. Collision radius and height**  
+**x. Collision radius and height**  
 *Link Unavailable*
 
-**23. Blocking volumes and how to prevent players from getting stuck**  
+**x. Blocking volumes and how to prevent players from getting stuck**  
 *Link Unavailable*
