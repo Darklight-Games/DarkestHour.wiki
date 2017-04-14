@@ -32,5 +32,11 @@ git lfs pull
 git lfs install --force
 ```
 
+# Install SmartGit
+1. Install the latest version of [SmartGit](http://www.syntevo.com/smartgit/)
+2. When prompted to choose a license, select **Non-commercial use only (all features, but no support)**.
+3. From the menu, select **Repository**<kbd>></kbd>**Add or Create...** or press <kbd>Ctrl</kbd>+<kbd>O</kbd>.
+4. Enter the path to your Red Orchestra directory (`RODIR`) (eg. `C:/Program Files (x86)/Steam/steamapps/common/Red Orchestra`) and click **OK**.
+
 # Done!
 Nice work! You're now ready to work with DarkestHourDev!
