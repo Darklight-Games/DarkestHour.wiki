@@ -25,7 +25,7 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **8. [BSP Cuts and Optimization](https://www.youtube.com/watch?v=4oCA7MarrJo)**    
 *Some info on BSP cuts, build process, why important to keep BSP simple, optimizing resource usage, and fixing HoM issues*
 
-**9. [Removing duplicates and cleaning the myLevel packages] (https://www.youtube.com/watch?v=mSk8JPtkRRs)**
+**9. [Removing duplicates and cleaning the myLevel packages](https://www.youtube.com/watch?v=mSk8JPtkRRs)**
 *How to convert myLevel assets (textures & statics) to official package assets (if they exist)*
 
 
