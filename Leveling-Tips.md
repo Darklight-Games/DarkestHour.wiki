@@ -55,7 +55,7 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **x. Collision and its importance**  
 *Link Unavailable*
 
-**x. Your a poet and didn't know it!**  
+**x. Creating and using environment maps**    
 *Link Unavailable*
 
 **x. Keep lists, notes, and use it to motivate you (Finish Him!)**  
