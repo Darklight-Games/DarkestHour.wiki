@@ -4,11 +4,12 @@
 JUMPTO X, Y, Z
 ```
 
-Example:
-"JUMPTO -10185.0, 8791.0, -627.0"
+### Example
+```
+JUMPTO -10185.0, 8791.0, -627.0
+```
 
-*NOTE*
-You must have spaces after the commas or else it'll take you to some random location
+> NOTE: You must have spaces after the commas or else it'll take you to some random location
 
 # The static 'myLevel' package is showing many statics that aren't even used in the level. #
 
