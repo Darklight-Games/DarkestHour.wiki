@@ -7,7 +7,7 @@ This Git repository contain all code (`*.uc`) and asset files (eg. textures, sta
 
 Unlike the previous two-repository approach, build artifacts such as compiled binary files (`*.u`) are not stored in the repository. As a result, users are required to compile binaries before they are able to run `DarkestHourDev`.
 
-> Note that two different machines compiling the exact same code and assets will create binary files that are not be compatible with one another.
+> Note that two different machines compiling the exact same code and assets will create binary files that are not compatible with one another.
 
 ## Understanding Git
 It is highly recommended to understand what Git is and how it works. If you are unfamiliar with Git, please read and understand this guide on [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics).
