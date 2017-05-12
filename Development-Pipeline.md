@@ -1,5 +1,5 @@
 # Repository
-This Git repository contain all code (`*.uc`) and asset files (eg. textures, static meshes etc.). This one-repository, source-only approach has several key benefits:
+This Git repository contains all code (`*.uc`) and asset files (eg. textures, static meshes etc.). This one-repository, source-only approach has several key benefits:
 
 * Synchronicity of code and assets
 * Assets can be locally branched
