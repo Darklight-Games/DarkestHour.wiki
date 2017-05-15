@@ -17,7 +17,7 @@ This is an issue with naming of textures.  You likely have a terrain layer or a 
 
 # Cannot move an actor in the editor #
 
-bLockLocation in the actor's Advanced property tab is true, you must set it to false to move it.
+`bLockLocation` in the actor's Advanced property tab is `true`, you must set it to `false` to move it.
 
 # Paste to original location does not paste to the original location #
 
