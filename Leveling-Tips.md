@@ -28,7 +28,8 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **9. [Removing duplicates and cleaning the myLevel packages](https://www.youtube.com/watch?v=mSk8JPtkRRs)**    
 *How to convert myLevel assets (textures & statics) to official package assets (if they exist)*
 
-
+**10. [Setting up ladders](https://youtu.be/YA2_53RN5kg)**    
+*How to get ladders to be consistent and intuitive to the player*
 
 
 **x. Terrain editing, do's and don'ts of terrain**  
