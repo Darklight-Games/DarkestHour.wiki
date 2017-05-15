@@ -31,6 +31,8 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **10. [Setting up ladders](https://youtu.be/YA2_53RN5kg)**    
 *How to get ladders to be consistent and intuitive to the player*
 
+**11. [Changing terrain layer resolution](https://youtu.be/yuRPIhsKIUA)**    
+*Why terrain layers should be the same resolution and how to change them.*
 
 **x. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
