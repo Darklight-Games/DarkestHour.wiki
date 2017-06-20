@@ -6,8 +6,8 @@ Okay so I wanted this to be a comprehensive guide on how to setup an Advance map
 3) Objectives that sequence correctly
 4) A setup phase manager (very important to have setup correctly)
 5) Black boundaries (prevent players from leaving assembly areas)
-6) Setting the DH_LevelInfo to use rallies, constructions, and be game-type `Advance`
-7) Setting the DH_LevelInfo to have infinite time and enough reinforcements
+6) Setting the `DH_LevelInfo` to use rally points, constructions, and be game-type `Advance`
+7) Setting the `DH_LevelInfo` to have infinite time and enough reinforcements
 8) Proper vehicle load-outs (has supply trucks)
 
 # Requirements:
