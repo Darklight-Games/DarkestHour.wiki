@@ -34,6 +34,9 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **11. [Changing terrain layer resolution](https://youtu.be/yuRPIhsKIUA)**    
 *Why terrain layers should be the same resolution and how to change them.*
 
+**12. [[Bloom Guide]]**    
+*A tripwire bloom guide which explains the variables.*
+
 **x. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
 
