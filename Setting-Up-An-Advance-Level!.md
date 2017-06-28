@@ -9,6 +9,7 @@ Okay so I wanted this to be a comprehensive guide on how to setup an Advance map
 6) Setting the `DH_LevelInfo` to use rally points, constructions, and be game-type `Advance`
 7) Setting the `DH_LevelInfo` to have infinite time and enough reinforcements
 8) Proper vehicle load-outs (has supply trucks)
+9) Adjust role specific additional spawn time
 
 # Requirements:
 Advance is a game type that has a unique flow that is determined by the players. It requires a certain level of complexity to the level and a level large enough to allow for the rules governing the Rally Points and Platoon HQs. The level needs to be large, but also have enough cover to allow for these things to work well.
