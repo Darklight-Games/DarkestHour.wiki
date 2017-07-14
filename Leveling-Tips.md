@@ -37,6 +37,9 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **12. [[Bloom Guide]]**    
 *A tripwire bloom guide which explains the variables.*
 
+**13. [Terrain Variables](https://youtu.be/qyCWYY_6ZjU)**    
+*Various terrain variables explained.*
+
 **x. Terrain editing, do's and don'ts of terrain**  
 *Link Unavailable*
 
