@@ -16,3 +16,6 @@ Advance is a game type that has a unique flow that is determined by the players.
 
 # Preparation:
 To start off you need to make sure the level is prepared to add game play to.  It needs to be ... to be continued...
+
+# Main Spawn Actors:
+Copy this code here and then paste the ASC text into the editor to add 174 actors which make up both the Axis and Allied main spawns.
