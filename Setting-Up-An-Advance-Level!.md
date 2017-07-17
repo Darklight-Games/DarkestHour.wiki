@@ -15,7 +15,8 @@ Okay so I wanted this to be a comprehensive guide on how to setup an Advance map
 Advance is a game type that has a unique flow that is determined by the players. It requires a certain level of complexity to the level and a level large enough to allow for the rules governing the Rally Points and Platoon HQs. The level needs to be large, but also have enough cover to allow for these things to work well.
 
 # Preparation:
-To start off you need to make sure the level is prepared to add game play to.  It needs to be ... to be continued...
+To start off you need to make sure the level is prepared to add game play to.  A level ready to be game play prepped does not have the following:
+ spawns, spawnpoints, playerstarts, RO or DHSpawnAreas, ad
 
 # Main Spawn Actors:
-Copy this code here and then paste the ASC text into the editor to add 174 actors which make up both the Axis and Allied main spawns.
+Copy this text [here](https://pastebin.com/w26YsJz2) and then paste into the editor to add 174 actors which make up both the Axis and Allied main spawns.
