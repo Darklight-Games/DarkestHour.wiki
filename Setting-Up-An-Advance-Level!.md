@@ -22,7 +22,9 @@ To start off you need to make sure the level is prepared to add game play to.  A
 4) Objectives (unless these are already ready)
 5) LevelActors (any actors that won't be needed that could affect gameplay)
 
-> ![](http://i.imgur.com/sCtzeLE.jpg) A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section. 
+![](http://i.imgur.com/sCtzeLE.jpg)
+
+> _A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section._
 
 # Main Spawn Actors:
 Copy this text [here](https://pastebin.com/w26YsJz2) and then paste into the editor to add 174 actors which make up both the Axis and Allied main spawns.
