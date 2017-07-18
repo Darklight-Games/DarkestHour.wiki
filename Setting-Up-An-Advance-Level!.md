@@ -43,3 +43,11 @@ The setup phase manager handles a lot of functionality for Advance. The beginnin
 * **PhaseMineFieldTag**: If for some reason you need minefields active during the setup phase you can tag them here, better to use the black box boundaries though.
 * **SetupPhaseDuration**: How long should the setup phase be in seconds. (Recommended: default)
 * **SpawningEnabledTime**: How long until players can spawn. (Recommended: default)
+
+
+
+
+
+# Random tips to add as notes throughout this guide
+1. You can reduce actors by reusing volumes, for example using a restriction volume for the spawn protection volume.
+2. Make sure each spawn point has enough spawn hints for vehicles and infantry.
