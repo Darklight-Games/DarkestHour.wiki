@@ -33,3 +33,13 @@ Open this [link](https://pastebin.com/raw/w26YsJz2) in a new tab and (use Ctrl+A
 The setup phase manager handles a lot of functionality for Advance. The beginning of the Advance round is very important for many reasons, therefore it is important to have the proper variables setup for the manager. Lets go over the variables and give recommendation on each.
 
 ![](http://i.imgur.com/HpkWthB.jpg)
+
+* **bPreventTimeChangeAtZeroReinf**: By default when a team runs out of reinforcements, the round time is changed, we don't want to have this functionality even though we will likely have infinite time on. (Recommended: true)
+* **bResetRoundTimer**: You can choose to have the round timer restart when the setup phase ends. Because Advance should have no round time, this is mostly for Cutoff. (Recommended: false)
+* **InitialSpawnPointTags**: These are the tags for the spawns you want active during the setup phase, they will deactivate after the phase is over.
+* **PhaseBoundaryTag**: This should be the tag you use for each black box boundary for each spawn players can spawn at during the setup phase. (Recommended: "SetupBoundaries")
+* **PhaseEndReinforcements**: This is used to change the reinforcements after the setup phase is over. Useful for cutoff where you want limited or no reinforcements. (Recommended: default)
+* **PhaseEndSounds**: These are the sounds players will hear when the phase ends, optional for each side.
+* **PhaseMineFieldTag**: If for some reason you need minefields active during the setup phase you can tag them here, better to use the black box boundaries though.
+* **SetupPhaseDuration**: How long should the setup phase be in seconds. (Recommended: default)
+* **SpawningEnabledTime**: How long until players can spawn. (Recommended: default)
