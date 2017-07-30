@@ -27,3 +27,5 @@ To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need 
 You now have a shortcut to open the Darkest Hour SDK!
 
 If you want to create a shortcut for any other mod (eg. `DarkestHourDev`), simply replace `DarkestHour` with the name of the mod you wish to create a shortcut for.
+
+(After 8.0 is released, this will need updated to have ROEdLAA.exe instead of ROED.exe)
