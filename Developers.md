@@ -16,6 +16,9 @@
 * [[Template Levels]]
 * [[SDK Bugs]]
 
+# Debugging
+* [[Multiplayer Testing]]
+
 # Tools
 * [[make]]
 * [[umodel]]
