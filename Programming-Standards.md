@@ -55,7 +55,9 @@ All Darkest Hour: Europe '44-'45 classes must be prefixed with `DH`.  For exampl
 class DHPlayerReplicationInfo
 ```
 
-Underscores (`_`) should **not** be used.
+Currently, as in the past, there is a bit of a  hodge-podge of naming conventions depending on what package you're in. A while back, we made an effort to try and convert all of the hundreds of classes to use a new naming convention, but we soon realized that in order to maintain backwards compatibility, we could only do this in half-measures.
+
+Going forward, when making new classes, simply try to stick to the naming conventions established in the particular package you're working in.
 
 
 ## `bool` variables and functions ##
@@ -146,7 +148,7 @@ All official Darkest Hour: Europe '44-'45 `*.uc` files should contain the follow
 ```
 //==============================================================================
 // Darkest Hour: Europe '44-'45
-// Darklight Games (c) 2008-2016
+// Darklight Games (c) 2008-2017
 //==============================================================================
 ```
 
