@@ -8,6 +8,7 @@
 * [[Creating a Mutator]]
 
 # Levelers
+* [[Leveling Introduction]]
 * [[SDK Installation]]
 * [[SDK Troubleshooting]]
 * [[Setting Up An Advance Level!]]
