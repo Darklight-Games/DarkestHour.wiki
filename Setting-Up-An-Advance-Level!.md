@@ -27,7 +27,7 @@ To start off you need to make sure the level is prepared to add game play to.  A
 > _A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section._
 
 # Main Spawn Actors:
-Open this [link](https://pastebin.com/raw/w26YsJz2) in a new tab and (use Ctrl+A to select all) and then copy and paste into the editor (with your prepped level open) to add 174 actors which make up both the Axis and Allied main spawns.
+Open this [link](https://pastebin.com/raw/FGwqNeBC) in a new tab and (use Ctrl+A to select all) and then copy and paste into the editor (with your prepped level open) to add 174 actors which make up both the Axis and Allied main spawns.
 
 # Setup Phase Manager:
 The setup phase manager handles a lot of functionality for Advance. The beginning of the Advance round is very important for many reasons, therefore it is important to have the proper variables setup for the manager. Lets go over the variables and give recommendation on each.
