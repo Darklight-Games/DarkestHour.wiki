@@ -16,7 +16,7 @@ The public beta version of Darkest Hour: Europe '44-'45 can be acquired through 
 
 
 ## When is the next public beta test scheduled?
-Public beta test events can be found on the Darkest Hour: Europe '44-'45 Test Team [event page](http://steamcommunity.com/groups/darkesthourtestteam/events).
+Public beta test events can be found on the Darkest Hour: Europe '44-'45 Test Team [event page](http://steamcommunity.com/games/DH/events).
 
 ## Help! I can't play the live game anymore!
 
