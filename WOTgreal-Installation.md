@@ -67,7 +67,6 @@ Cursor Past EOL | No
 Tabs to Spaces on Load | Yes
 Trim Whitespace on Save | Yes
 Tab Key inserts tab char | No
-Bracket Completion | No
 
 ## Compiling & Debugging ##
 
