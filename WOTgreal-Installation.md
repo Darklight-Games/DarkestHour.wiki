@@ -37,7 +37,7 @@ Menu Name | DarkestHourDev
 * Input the following values:
 
 Field | Value
---- | --- | ---
+--- | ---
 Run Commandline | `-mod=DarkestHourDev`
 Game INI File | `<RODIR>\DarkestHourDev\System\DarkestHourDev.ini`
 User INI File | `darkesthourdevUser.ini`
@@ -61,7 +61,7 @@ Tab Width | 4
 ### Options ###
 
 Field | Value
---- | --- | ---
+--- | ---
 Cursor Past EOF | No
 Cursor Past EOL | No
 Tabs to Spaces on Load | Yes
