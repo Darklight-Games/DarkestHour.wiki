@@ -4,7 +4,7 @@ Unlike `ucc.exe` and WOTgreal, `make` will copy successfully compiled packages t
 
 Like `ucc.exe`, it will only attempt to compile and perform file operations on packages that are listed in the `<ModName>.ini`'s `EditPackages` entries.
 
-By default, `make.py` will only build for packages that have changed since the last build. If you want to compile all packages fresh, you can supply the `-clean` argument.
+By default, `make.py` will only build for packages that have changed since the last build. If you get yourself into a bind, and you want to compile all packages from scratch, you can supply the `-clean` argument.
 
 # Usage
 
