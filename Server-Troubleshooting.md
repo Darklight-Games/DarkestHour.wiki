@@ -1,4 +1,4 @@
-# Artillery does not work after upgrading my server to v8.0.3.
+# Artillery does not work after upgrading my server to `v8.0.3`.
 v8.0.3 added a new package, `DH_Artillery`. Due to the way packages are handled in the UT2004 engine, you must manually add new code packages to your server's existing configuration file. To fix this, follow these steps:
 
 1. Open your server's `/System/DarkestHour.ini` file.
