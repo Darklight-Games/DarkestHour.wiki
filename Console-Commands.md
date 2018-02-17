@@ -1,1 +1,2 @@
 `adminlogin <password>`
+`adminlogout`
