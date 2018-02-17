@@ -2,4 +2,4 @@
 
 `adminlogout`
 
-`addbots <number:Integer>
+`addbots <number:Integer>`
