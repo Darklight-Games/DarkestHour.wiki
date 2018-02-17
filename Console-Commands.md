@@ -2,4 +2,4 @@
 `adminlogout`
 `addbots <number:Integer>`
 `resetgame`
-`rmode <mode:Integer[0..7]>
+`rmode <mode:Integer[0..7]>`
