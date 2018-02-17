@@ -1,3 +1,5 @@
-`adminlogin <password>`
+`adminlogin <password:String>`
 
 `adminlogout`
+
+`addbots <number:Integer>
