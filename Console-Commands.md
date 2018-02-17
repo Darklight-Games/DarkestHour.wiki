@@ -3,3 +3,5 @@
 `adminlogout`
 
 `addbots <number:Integer>`
+
+`resetgame`
