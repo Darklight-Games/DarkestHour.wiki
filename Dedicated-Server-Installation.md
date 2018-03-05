@@ -9,11 +9,23 @@ Click [here](https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_Steam
 
 Open a new command prompt (Windows) or Terminal window (Linux) and enter the following commands, being sure to replace values like `<STEAMCMD_DIR>` with the correct values for your machine.
 
+## Windows
+
     cd "<STEAMCMD_DIR>"
     steamcmd
     login "<STEAM_USERNAME>" "<STEAM_PASSWORD>"
     force_install_dir "<INSTALL_DIR>"
     app_update 223240 verify
+    app_update 1290 verify
+    quit
+
+## Linux
+
+    cd "<STEAMCMD_DIR>"
+    steamcmd
+    login "<STEAM_USERNAME>" "<STEAM_PASSWORD>"
+    force_install_dir "<INSTALL_DIR>"
+    app_update 223250 verify
     app_update 1290 verify
     quit
 
