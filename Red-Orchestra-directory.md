@@ -1,5 +1,3 @@
-
-# Locating your Red Orchestra folder
 To locate your Red Orchestra folder, simply do the following:
 
 1. Open Steam.
