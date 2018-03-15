@@ -1,8 +1,8 @@
-WORK IN PROGRESS
+After successfully setting up the SDK, you will be wondering where to begin. Where to start all depends on what you want to accomplish.
 
-After successfully setting up the SDK, you'll be wondering where to begin.
-
-Starting a level from scratch is difficult and even experienced levelers will have to use a reference to remember all the things that need to be done.  There are many ways to get started, but if your goal is to create a level, the biggest and most important tip is to START SMALL.  Don't have your first level a giant map, have it very small, perhaps as just a specific area of your planned map.  As you complete the small area, you can expand on it.  Here are a few starting point recommendations and their prospects.
+If you want to EDIT gameplay and setup new game play for existing levels, then the best place to start is learning how levels are setup for gameplay. It is advisable to look into actors, actor settings, spawn points, objectives, and editor basics.
+If you want to create brand new maps, then it is advisable to start small. Your first level is not going to be some grand and detailed map. Starting big will always result in a giant mess that you spend way too much time on, only to end up having to delete it or never see it played.
+Here are a few starting point recommendations and their prospects.
 
 1) Following video tutorials:
 Video tutorials can be a very good way to learn, but a lot of the time you will be bogged down by currently unneeded information. Also video tutorials can assume you know something and leave an important step out, making them a bit frustrating. If you don't know what you are doing start beginner tutorials.
