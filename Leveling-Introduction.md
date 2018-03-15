@@ -7,7 +7,7 @@ Here are a few starting point recommendations and their prospects.
 ## Here are some starting ideas:
 
 ### 1) Following video tutorials:
-Video tutorials can be a very good way to learn, but a lot of the time you will be bogged down by _currently_ unneeded information. Also video tutorials can assume you know something and leave an important step out, making them a bit frustrating. If you don't know what you are doing start beginner tutorials.
+Video tutorials can be a very good way to learn, but a lot of the time you will be bogged down by _currently_ unneeded information. Also video tutorials can assume you know something and leave an important step out, making them a bit frustrating. If you don't know what you are doing start with beginner tutorials.
 
 Recommended videos:
 * https://www.3dbuzz.com/training/view/unreal-tournament-2003-2004/creating-levels
