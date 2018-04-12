@@ -1,13 +1,12 @@
 `make` is a Python script that compiles scripts for modifications of Red Orchestra: Ostfront such as `DarkestHourDev`.
 
-Unlike `ucc.exe` and WOTgreal, `make` will copy successfully compiled packages to their respective folders.
-
-Like `ucc.exe`, it will only attempt to compile and perform file operations on packages that are listed in the `<ModName>.ini`'s `EditPackages` entries.
-
-By default, `make.py` will only build for packages that have changed since the last build. If you get yourself into a bind, and you want to compile all packages from scratch, you can supply the `-clean` argument.
+# Features
+* Will copy successfully compiled packages to their respective folders.
+* Will only attempt to compile packages that have changed since the last build (achieved by performing a hash check on the contents of all `*.uc` files within a package).
+* Will automatically build dependent packages (determined by order of `EditPackage` entries in configuration file).
+* Can automatically generate international localization (`int`) files.
 
 # Usage
-
 
 ```
 usage: make.py [-h] -mod MOD [-clean] [-dumpint] dir
