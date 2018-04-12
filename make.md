@@ -1,4 +1,6 @@
-`make` is a Python script that compiles scripts for modifications of Red Orchestra: Ostfront such as `DarkestHourDev`.
+`make` is a Python script that compiles scripts for modifications of Red Orchestra: Ostfront.
+
+The tool was specifically developed to make up for a lack of automatic file and package management functionality in the base compiler program ([[ucc]]).
 
 # Features
 * Will copy successfully compiled packages to their respective folders.
