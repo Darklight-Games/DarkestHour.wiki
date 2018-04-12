@@ -9,7 +9,7 @@
 # Usage
 
 ```
-usage: make.py [-h] -mod MOD [-clean] [-dumpint] dir
+usage: make.py [-h] -mod MOD [-clean] [-dumpint] [-snapshot] dir
 
 positional arguments:
   dir         root directory
@@ -19,4 +19,5 @@ optional arguments:
   -mod MOD    mod name
   -clean      compile all packages
   -dumpint    dump localization files (.int)
+  -snapshot   generate an archive of all build artefacts
 ```
