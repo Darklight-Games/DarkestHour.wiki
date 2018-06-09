@@ -6,6 +6,7 @@
 * [[WOTgreal Installation]]
 * [[Programming Standards]]
 * [[Creating a Mutator]]
+* [[Creating Custom Constructions]]
 
 # Levelers
 * [[Leveling Introduction]]
