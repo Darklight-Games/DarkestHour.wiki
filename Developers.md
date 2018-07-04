@@ -3,10 +3,12 @@
 * [[Development Pipeline]]
 
 # Programmers
-* [[WOTgreal Installation]]
 * [[Programming Standards]]
 * [[Creating a Mutator]]
 * [[Creating Custom Constructions]]
+## WOTgreal
+* [[WOTgreal Installation]]
+* [[WOTgreal Debugging]]
 
 # Levelers
 * [[Leveling Introduction]]
