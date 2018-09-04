@@ -9,7 +9,7 @@ This guide will walk you through the steps needed to install the development env
 We use Python to supplement our various build processes.
 
 1. Download and run the [Python 3.5.4](https://www.python.org/downloads/release/python-354/) installer.
-1. During the installation, set **Add python.exe to Path** to **Will be installed on local drive** when prompted.
+1. During the installation, ensure that **Add Python to environment variables** is checked.
 
 # Install Git #
 
