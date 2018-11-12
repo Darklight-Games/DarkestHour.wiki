@@ -14,18 +14,17 @@ The SDK will then install. Once it has been installed, continue to the next sect
 # Create Shortcut
 To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need to create a shortcut to the Red Orchestra SDK and supply some special parameters so that it knows it is editing Darkest Hour and not Red Orchestra.
 
-1. In Windows Explorer, navigate to the `%RODIR%\System` directory.
-2. Right-click `ROEd.exe`,  select **Send To**, then **Desktop**.
+1. In Windows Explorer, navigate to the Red Orchestra System directory (`%RODIR%/System`).
+2. Right-click `ROEdLAA.exe`,  select **Send To**, then **Desktop**.
 3. Navigate to your Desktop (<kbd>⌘</kbd>+<kbd>D</kbd>).
-4. Right-click the newly created shortcut (**ROEd.exe - Shortcut**), then select **Properties**.
+4. Right-click the newly created shortcut (**ROEdLAA.exe - Shortcut**), then select **Properties**.
 7. Select the **General** tab.
 6. Rename the shortcut to `DarkestHour SDK`.
 5. Select the **Shortcut** tab.
-6. Under **Target**, input `%RODIR%\System\ROEd.exe" -mod=DarkestHour -nogamma`
+6. Under **Target**, input `"%RODIR%\System\ROEdLAA.exe" -mod=DarkestHour -nogamma`
 8. Click **OK**.
 
-You now have a shortcut to open the Darkest Hour SDK!
+> If you want to create a shortcut for the development version of the game (`DarkestHourDev`), simply replace `-mod=DarkestHour` with `-mod=DarkestHourDev`.
 
-If you want to create a shortcut for any other mod (eg. `DarkestHourDev`), simply replace `DarkestHour` with the name of the mod you wish to create a shortcut for.
-
-> After 8.0 is released, this will need updated to have ROEdLAA.exe instead of ROED.exe
+# All done!
+You now have a shortcut to open the Darkest Hour SDK! Now that you're all set up, learn how to get started creating levels by reading the [[Leveling Introduction]].
