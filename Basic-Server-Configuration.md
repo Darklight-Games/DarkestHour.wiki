@@ -16,6 +16,8 @@ ListenPort=8075
 ```
 To be able to access the WebAdmin panel, you must provide a base admin password.  Find `[Engine.AccessControl]` and set a password for `AdminPassword`.  Once finished, save and launch your server to ensure WebAdmin is working.
 
+If you would like to improve the visuals of your Web Admin panel, so it doesn't have ugly colors and images from UT2004, you can apply this web folder over the server's web folder replacing all files: https://drive.google.com/open?id=1HJ3ezTcnkzJRz96q6TQNhaghetn3fOmr
+
 ## Enabling Map Voting
 In WebAdmin, you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini` configuration file, but doing it from WebAdmin is easier. You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`. To make sure the server properly saves this, shut down the server and restart.
 
