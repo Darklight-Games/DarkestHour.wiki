@@ -26,3 +26,7 @@ This is a problem with the editor, you must use a script to adjust for the offse
 # Players are just randomly dying for no apparent reason in a certain spot #
 
 This could be several issues.  Kill-Z is a height at which pawns are killed, so check to make sure it is low enough in the zone info.  BSP brushes set to have invisible sides can slay nearby players.  Check for a physics volume, mine volume, or any nearby actors which can cause damage.
+
+# Load error regarding Bondarevo_T.Glass : Shader Bondarevo_T.Glass.glassShader
+
+Your level references `shawjBondarevo_SM.usx` which has a ghost reference to the above shader, which doesn't exist. Never reference any assets in `shawjBondarevo_SM.usx` and to remove references to it,  you can just convert the assets you do reference to `myLevel` package
