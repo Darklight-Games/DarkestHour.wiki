@@ -62,7 +62,7 @@ _Tips: The actors are setup with groups to make for easier selecting. Also when 
 # Additional Setup Steps
 1) Move the setup phase manager near the DH_LevelInfo and set reinforcement values
 2) Make sure the `DH_LevelInfo` has the gametype set to Advance
-3) Make sure the `DH_LevelInfo` has infinite time (-1) and enough reinforcements for setup phase (1000 will do)
+3) Make sure the `DH_LevelInfo` has infinite time (set to 0) and enough reinforcements for setup phase (1000 will do)
 4) Add proper vehicle loadouts to `DHSpawnManager` (add supply trucks)
 
 # Additional Info
