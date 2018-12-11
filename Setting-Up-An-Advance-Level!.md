@@ -15,8 +15,8 @@ This is a comprehensive guide on how to setup an Advance map. So lets break down
 * Contains the reinforcements for each team (values are scaled based on # of players)
 
 ## Main Spawn Actors
-* `DHSpawnpoint` with bMainSpawn = true
-* Enough space and hints for infantry and vehicles
+### DHSpawnpoint _(should have bMainSpawn = true)_
+### Enough space and hints for infantry and vehicles
 * Hidden spawn room (this goes under the terrain, but inside the protection volume)
 * `DHMainBaseSupplyCache` with static supply cache crates to indicate its location
 * `Volume` for protection (make sure the hidden spawn room is inside this volume + positioned for spawn protection)
