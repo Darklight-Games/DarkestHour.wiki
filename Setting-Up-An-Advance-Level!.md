@@ -1,15 +1,36 @@
-Okay so I wanted this to be a comprehensive guide on how to setup an Advance map. I will keep updating this until it is pretty solid and useful even for me. So lets break down what is needed for Advance game type.
+This is a comprehensive guide on how to setup an Advance map. So lets break down what is needed for Advance game type.
 
-# General Specifications
-1) Main spawns (Axis and Allies)
-2) Sometimes initial spawns (forward spawns to make battles happen earlier)
-3) Objectives that sequence correctly
-4) A setup phase manager (very important to have setup correctly)
-5) Black boundaries (prevent players from leaving assembly areas)
-6) Setting the `DH_LevelInfo` to use rally points, constructions, and be game-type `Advance`
-7) Setting the `DH_LevelInfo` to have infinite time and enough reinforcements
-8) Proper vehicle load-outs (has supply trucks)
-9) Adjust role specific additional spawn time
+# General Actor Requirements
+* Actors required for any DH map
+    * `DHLevelInfo`
+    * `DHSpawnManager`
+* Objectives (`DHAdvanceObjective` makes for easy setup)
+* `DHSetupPhaseManager` this handles the setup phase, initial spawns, reinforcements, and more
+* Main spawn actors
+    * `DHSpawnpoint` with bMainSpawn = true
+    * Enough space and hints for infantry and vehicles
+    * Hidden spawn room (this goes under the terrain, but inside the protection volume)
+    * `DHMainBaseSupplyCache` with static supply cache crates to indicate its location
+    * `Volume` for protection (make sure the hidden spawn room is inside this volume + positioned for spawn protection)
+    * Black boundary box (this is a `DH_DestroyableSM` which goes away once the round is life, handled by `DHSetupPhaseManager`)
+    * `DHRestrictionVolume` (this goes over the hints, to prevent griefers from building things to trap the spawns in)
+    * `DHMineVolume` (this is to prevent enemies from coming near the main base, it should be larger than the protection volume)
+* Initial spawns if desired
+    * Another `DHSpawnPoint` with bSpawnSpawn=false and any desired hints
+    * A surrounding black boundary box
+
+# Spawn Setup Steps
+1) Paste spawn actors (Axis and Allies): [link](https://pastebin.com/raw/CZEWE3r6)
+2) Move spawn actors to desired locations (make sure volumes/boundaries aren't floating)
+3) Remove undesired initial spawns (or add more if desired)
+
+_Tips: The actors are setup with groups to make for easier selecting. Also when positioning hints, its easy to position them by select a corner hint, then band selecting the rest then you can rotate them on a pivot where the first hint you selected._
+
+# Additional Setup Steps
+1) Move the setup phase manager near the DH_LevelInfo and set reinforcement values
+2) Make sure the `DH_LevelInfo` has the gametype set to Advance
+3) Make sure the `DH_LevelInfo` has infinite time (-1) and enough reinforcements for setup phase (1000 will do)
+4) Add proper vehicle loadouts to `DHSpawnManager` (add supply trucks)
 
 # Requirements:
 Advance is a game type that has a unique flow that is determined by the players. It requires a certain level of complexity to the level and a level large enough to allow for the rules governing the Rally Points and Platoon HQs. The level needs to be large, but also have enough cover to allow for these things to work well.
@@ -27,7 +48,7 @@ To start off you need to make sure the level is prepared to add game play to.  A
 > _A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section._
 
 # Main Spawn Actors:
-Open this [link](https://pastebin.com/raw/FGwqNeBC) in a new tab and (use Ctrl+A to select all) and then copy and paste into the editor (with your prepped level open) to add 174 actors which make up both the Axis and Allied main spawns.
+Open this [link](https://pastebin.com/raw/CZEWE3r6) in a new tab and (use Ctrl+A to select all) and then copy and paste into the editor (with your prepped level open) to add 174 actors which make up both the Axis and Allied main spawns.
 
 # Setup Phase Manager:
 The setup phase manager handles a lot of functionality for Advance. The beginning of the Advance round is very important for many reasons, therefore it is important to have the proper variables setup for the manager. Lets go over the variables and give recommendation on each.
