@@ -1,7 +1,7 @@
 This is a comprehensive guide on how to setup an Advance map. So lets break down what is needed for Advance game type.
 
 # General Actor Requirements
-## Actors required for any DH map
+## Fundamentals _(required for any level)_
 * `DHLevelInfo`
 * `DHSpawnManager`
 
@@ -12,17 +12,17 @@ This is a comprehensive guide on how to setup an Advance map. So lets break down
 ## DHSetupPhaseManager
 * This actor handles the initial phase before the battle begins
 * Contains the initial spawn tags
-* Contains the reinforcements (values are scaled based on # of players)
+* Contains the reinforcements for each team (values are scaled based on # of players)
 
 ## Main Spawn Actors
-    * `DHSpawnpoint` with bMainSpawn = true
-    * Enough space and hints for infantry and vehicles
-    * Hidden spawn room (this goes under the terrain, but inside the protection volume)
-    * `DHMainBaseSupplyCache` with static supply cache crates to indicate its location
-    * `Volume` for protection (make sure the hidden spawn room is inside this volume + positioned for spawn protection)
-    * Black boundary box (this is a `DH_DestroyableSM` which goes away once the round is life, handled by `DHSetupPhaseManager`)
-    * `DHRestrictionVolume` (this goes over the hints, to prevent griefers from building things to trap the spawns in)
-    * `DHMineVolume` (this is to prevent enemies from coming near the main base, it should be larger than the protection volume)
+* `DHSpawnpoint` with bMainSpawn = true
+* Enough space and hints for infantry and vehicles
+* Hidden spawn room (this goes under the terrain, but inside the protection volume)
+* `DHMainBaseSupplyCache` with static supply cache crates to indicate its location
+* `Volume` for protection (make sure the hidden spawn room is inside this volume + positioned for spawn protection)
+* Black boundary box (this is a `DH_DestroyableSM` which goes away once the round is life, handled by `DHSetupPhaseManager`)
+* `DHRestrictionVolume` (this goes over the hints, to prevent griefers from building things to trap the spawns in)
+* `DHMineVolume` (this is to prevent enemies from coming near the main base, it should be larger than the protection volume)
 * Initial spawns if desired
     * Another `DHSpawnPoint` with bSpawnSpawn=false and any desired hints
     * A surrounding black boundary box
