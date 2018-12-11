@@ -40,7 +40,7 @@ This is a comprehensive guide on how to setup an Advance map. So lets break down
 * Also make sure to have additional surrounding black boundary boxes
 
 # Spawn Setup Steps
-1) Paste spawn actors (Axis and Allies): [link](https://pastebin.com/raw/CZEWE3r6)
+1) Paste spawn actors (Axis and Allies): [Spawn Actors](https://pastebin.com/raw/CZEWE3r6)
 2) Move spawn actors to desired locations (make sure volumes/boundaries aren't floating)
 3) Remove undesired initial spawns (or add more if desired)
 
