@@ -1,12 +1,20 @@
 This is a comprehensive guide on how to setup an Advance map. So lets break down what is needed for Advance game type.
 
 # General Actor Requirements
-* Actors required for any DH map
-    * `DHLevelInfo`
-    * `DHSpawnManager`
-* Objectives (`DHAdvanceObjective` makes for easy setup)
-* `DHSetupPhaseManager` this handles the setup phase, initial spawns, reinforcements, and more
-* Main spawn actors
+## Actors required for any DH map
+* `DHLevelInfo`
+* `DHSpawnManager`
+
+## Objectives
+* Use `DHAdvanceObjective` for easy setup (for a guide on how to setup Advance objectives: )
+* Its best if you have the objectives spread evenly apart, ideally with enough space in-between to place a HQ
+
+## DHSetupPhaseManager
+* This actor handles the initial phase before the battle begins
+* Contains the initial spawn tags
+* Contains the reinforcements (values are scaled based on # of players)
+
+## Main Spawn Actors
     * `DHSpawnpoint` with bMainSpawn = true
     * Enough space and hints for infantry and vehicles
     * Hidden spawn room (this goes under the terrain, but inside the protection volume)
