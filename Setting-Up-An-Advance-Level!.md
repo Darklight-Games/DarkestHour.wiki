@@ -1,6 +1,19 @@
-This is a comprehensive guide on how to setup an Advance map. So lets break down what is needed for Advance game type.
+# Requirements:
+This is a comprehensive guide on how to setup an Advance map. So lets break down what is needed for Advance game type. Advance is a game type that has a unique flow that is determined by the players. It requires a certain level of complexity to the level and a level large enough to allow for the rules governing the Rally Points and Platoon HQs. The level needs to be somewhat large, but also have enough cover to allow for these things to work well.
 
-# General Actor Requirements
+# Preparation:
+To start off you need to make sure the level is prepared to add game play to.  A level ready to be game play prepped does **not** have the following:
+1) Spawns (DHSpawnPoints or PlayerStarts)
+2) SpawnAreas (ROSpawnArea or DHSpawnAreas)
+3) Minefields (except for those used as bound extents for the level)
+4) Objectives (unless these are already ready)
+5) LevelActors (any actors that won't be needed that could affect gameplay)
+
+![](http://i.imgur.com/sCtzeLE.jpg)
+
+> _A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section._
+
+# General Actor Specifications
 ## Fundamentals _(required for any level)_
 * `DHLevelInfo`
 * `DHSpawnManager`
@@ -52,25 +65,11 @@ _Tips: The actors are setup with groups to make for easier selecting. Also when 
 3) Make sure the `DH_LevelInfo` has infinite time (-1) and enough reinforcements for setup phase (1000 will do)
 4) Add proper vehicle loadouts to `DHSpawnManager` (add supply trucks)
 
-# Requirements:
-Advance is a game type that has a unique flow that is determined by the players. It requires a certain level of complexity to the level and a level large enough to allow for the rules governing the Rally Points and Platoon HQs. The level needs to be large, but also have enough cover to allow for these things to work well.
-
-# Preparation:
-To start off you need to make sure the level is prepared to add game play to.  A level ready to be game play prepped does **not** have the following:
-1) Spawns (DHSpawnPoints or PlayerStarts)
-2) SpawnAreas (ROSpawnArea or DHSpawnAreas)
-3) Minefields (except for those used as bound extents for the level)
-4) Objectives (unless these are already ready)
-5) LevelActors (any actors that won't be needed that could affect gameplay)
-
-![](http://i.imgur.com/sCtzeLE.jpg)
-
-> _A good tip for making sure the level is prepped is to use the actor search tool and search for "DH" or "RO" in the name section._
-
-# Main Spawn Actors:
+# Additional Info
+## Main Spawn Actors:
 Open this [link](https://pastebin.com/raw/CZEWE3r6) in a new tab and (use Ctrl+A to select all) and then copy and paste into the editor (with your prepped level open) to add 174 actors which make up both the Axis and Allied main spawns.
 
-# Setup Phase Manager:
+## Setup Phase Manager:
 The setup phase manager handles a lot of functionality for Advance. The beginning of the Advance round is very important for many reasons, therefore it is important to have the proper variables setup for the manager. Lets go over the variables and give recommendation on each.
 
 ![](http://i.imgur.com/HpkWthB.jpg)
@@ -84,10 +83,6 @@ The setup phase manager handles a lot of functionality for Advance. The beginnin
 * **PhaseMineFieldTag**: If for some reason you need minefields active during the setup phase you can tag them here, better to use the black box boundaries though.
 * **SetupPhaseDuration**: How long should the setup phase be in seconds. (Recommended: default)
 * **SpawningEnabledTime**: How long until players can spawn. (Recommended: default)
-
-
-
-
 
 # Random tips to add as notes throughout this guide
 1. You can reduce actors by reusing volumes, for example using a restriction volume for the spawn protection volume.
