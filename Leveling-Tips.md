@@ -40,7 +40,7 @@ https://drive.google.com/file/d/0B5vIgkJfdzldZ2ZXS2VoSF81ZFk/view
 **13. [Terrain Variables](https://youtu.be/qyCWYY_6ZjU)**    
 *Various terrain variables explained.*
 
-**14. [Centering TerrainInfo Actor](https://www.youtube.com/watch?v=MeXsCrELSvA)**
+**14. [Centering TerrainInfo Actor](https://www.youtube.com/watch?v=MeXsCrELSvA)**    
 *A tip on how to center your level and the TerrainInfo actor to world origin (0,0,0). This is important to properly support foxholes.*
 
 **x. Terrain editing, do's and don'ts of terrain**  
