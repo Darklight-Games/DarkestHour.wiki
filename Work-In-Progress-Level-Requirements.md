@@ -8,3 +8,4 @@
 - [ ] Spawns are setup correctly (no bugs with spawning)
 - [ ] Has overview map
 - [ ] Has loading screen
+- [ ] No Bloom
