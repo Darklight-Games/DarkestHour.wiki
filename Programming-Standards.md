@@ -148,7 +148,7 @@ All official Darkest Hour: Europe '44-'45 `*.uc` files should contain the follow
 ```
 //==============================================================================
 // Darkest Hour: Europe '44-'45
-// Darklight Games (c) 2008-2017
+// Darklight Games (c) 2008-2019
 //==============================================================================
 ```
 
