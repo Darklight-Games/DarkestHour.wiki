@@ -46,6 +46,8 @@ Consistent naming of variables, classes and functions is incredibly important.
 
 Borrowing from existing standards, **all** names must employ [CamelCase](https://en.wikipedia.org/wiki/CamelCase) for consistency.
 
+Avoid using abbreviations whenever possible, as it can make code more difficult to understand for newcomers and can obfuscate meaning.
+
 ## Classes ##
 
 All Darkest Hour: Europe '44-'45 classes must be prefixed with `DH`.  For example:
