@@ -2,7 +2,7 @@ WOTgreal is the de-facto IDE for programming in UnrealScript.
 
 # Installation #
 
-1. Download and run the [WOTgreal 3.005](https://www.dropbox.com/s/vbz99977r5gxycg/WOTgrealInstaller3005.exe?dl=0) installer.
+1. Download and run the [WOTgreal 3.005](https://github.com/cmbasnett/WOTgreal/raw/master/WOTgrealInstaller3005.exe) installer.
 3. Run WOTgreal.
 4. Select **Cancel** when presented with the WOTgreal Setup Wizard.
 5. Select **Options>Preferences...**.
