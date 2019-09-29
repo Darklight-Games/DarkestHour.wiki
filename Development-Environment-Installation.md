@@ -40,4 +40,7 @@ git lfs install --force
 4. Enter the path to your Red Orchestra directory (`RODIR`) (eg. `C:/Program Files (x86)/Steam/steamapps/common/Red Orchestra`) and click **OK**.
 
 # Done!
-Nice work! You're now ready to work with DarkestHourDev!
+Nice work! You're now ready to work with DarkestHourDev! Now what?
+
+* You can now run the development version of the game by running `%RODIR%/System/DarkestHourDev.bat`. Be aware that this batch file will *compile* the game's code files if necessary. Compilation can fail if there are errors in your code.
+* You can run the development version of the SDK by running `%RODIR%/System/DHEd.bat`.
