@@ -16,7 +16,7 @@ We use Python to supplement our various build processes.
 
 1. Download and run the [Git for Windows](http://msysgit.github.io/) installer.
 2. During the installation, check **Use Git from the Windows Command Prompt** when prompted.
-3. [Install Git Large File Storage](https://help.github.com/articles/installing-git-large-file-storage/).
+3. [Install Git Large File Storage](https://help.github.com/articles/installing-git-large-file-storage/). (Modern versions of the Git installer will have this as a built-in option!)
 
 # Clone Repository #
 
