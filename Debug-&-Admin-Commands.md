@@ -2,8 +2,6 @@ This list of debug commands is not consolidated.
 
 # Game Debug
 
-***
-
 **DebugSetRoleLimit** `(int Team, int Index, int NewLimit)`
 > Quick test function to change a role's limit (Allied only)
 > function doesn't support bots
@@ -50,12 +48,48 @@ This list of debug commands is not consolidated.
 ***
 
 **MidGameVote**
+> Initiates the mid game vote.
+
+***
+
+**SetAttrition** `(bool bEnabled)`
+> Toggles the reinforcements attrition. 
+>
+> WARNING: This function won't have an effect until the next `NotifyObjStateChanged()` call, i.e. you won't be able to enable/disable the attrition after the last objective has been captured. Use with care.
+
+***
+
+**ChangeSetupPhaseTime** `(int Minutes, optional int Seconds, optional string OperationType)`
+> Modifies the duration of the setup phase. This function is only valid during the setup phase.
+>
+> Operation types: `set` (default), `add`, `subtract`.
+>
+> Examples:
+> 
+> * Increase the time by 30s:
+>   `ChangeSetupPhaseTime 0 30 Add`
+>
+> * Set the time to 5:04:
+>   `ChangeSetupPhaseTime 5 4`
+
+***
+
+**SetDangerZone** `(bool bEnalbed)`
+> Toggles the danger zone on and off.
+
+***
+
+**SetDangerZoneNeutral** `(byte Factor)`
+> Adjusts the size of the neutral zone (range: `0..255`, default: `128`).
+
+***
+
+**SetDangerZoneBalance** `(int Factor)`
+> Shift the balance between axis and allied zones (range `-127..127`, default: `0`).
 
 ***
 
 # Player Debug
-
-***
 
 **BehindView** `(bool B)`
 
@@ -76,16 +110,16 @@ This list of debug commands is not consolidated.
 
 **DebugObstacles** `(optional int Option)`
 > * 0: Make all obstacles intact
-* 1: Clear all obstacles
-* 2: Randomly make all obstacles intact or cleared (50/50 chance)
-* 3: Print out the amount number of obstacles
-* 4: Reset obstacles as though a new round has started
+> * 1: Clear all obstacles
+> * 2: Randomly make all obstacles intact or cleared (50/50 chance)
+> * 3: Print out the amount number of obstacles
+> * 4: Reset obstacles as though a new round has started
 
 ***
 
 **DebugSpawnBots** `(int Team, optional int Num, optional int Distance)`
 > * Team is 0 for axis, 1 for allies, 2 for both
-* Num is optional & limits the number of bots that will be spawned (if not entered, zero is passed & gets used to signify no limit on numbers)
+> * Num is optional & limits the number of bots that will be spawned (if not entered, zero is passed & gets used to signify no limit on numbers)
 
 ***
 
@@ -122,7 +156,6 @@ This list of debug commands is not consolidated.
 
 ***
 
-///////////////////////////////////////////////////////////////////////////////////////
-//  *********************** VEHICLE DEBUG EXEC FUNCTIONS  *************************  //
-///////////////////////////////////////////////////////////////////////////////////////
-Matt!
+# Vehicle Debug
+
+TODO!
