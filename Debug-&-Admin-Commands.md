@@ -59,7 +59,7 @@ This list of debug commands is not consolidated.
 
 ***
 
-**ChangeSetupPhaseTime** `(int Minutes, optional int Seconds, optional string OperationType)`
+**ChangeSetupPhaseTime** `(int Minutes, int Seconds, optional string OperationType)`
 > Modifies the duration of the setup phase. This function is only valid during the setup phase.
 >
 > Operation types: `set` (default), `add`, `subtract`.
