@@ -3,7 +3,7 @@ The Red Orchestra SDK is a buggy piece of garbage that's prone to crashing frequ
 # Bugs
 * The SDK can sometimes initialize with a white space where the viewports are supposed to be. To fix this, go to `View`>`Viewports`>`Configure...` then click`OK`.
 
-* Some maps hang when loading and report not issues. The level can be loaded in SP, but not on a dedicated server. https://github.com/DarklightGames/DarkestHour/issues/1105
+* Some maps hang when loading and report no issues. The level can be loaded in SP, but not on a dedicated server. https://github.com/DarklightGames/DarkestHour/issues/1105
 
 # Crashes
 * Undoing (`Ctrl`+`Z`) any action that involves a `Projector` actor will generate [this crash](https://gist.github.com/cmbasnett/91f46bf32fa50be400fcc8cf09d963be).
