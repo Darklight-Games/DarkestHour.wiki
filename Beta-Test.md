@@ -5,7 +5,7 @@ The public beta version of Darkest Hour: Europe '44-'45 can be acquired through 
 2. Locate **Darkest Hour: Europe '44-'45** in your **Games** list.
 3. Right-click "**Darkest Hour: Europe '44-'45** then select **Properties**.
 4. Select the **Betas** tab.
-5. From the **Select the beta you would like to opt into** drop-down, select **beta - Public beta branch**.
+5. From the **Select the beta you would like to opt into** drop-down, select **prerelease - Pre-release testing branch**.
 6. Click **Close**.
 
 ![](http://i.imgur.com/6zRQy42.gif)
