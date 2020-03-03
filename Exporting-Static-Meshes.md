@@ -11,7 +11,7 @@ We maintain a Blender addon named `io_export_ase` that can export your models to
 3. Navigate to `Edit > Preferences`
 4. Navigate to `Addons`
 5. Click `Install...`
-6. Select the zip file you downloaded (eg. `io_export_ase-master-2.81.zip`) and click `Install`
+6. Select the zip file you downloaded (eg. `io_export_ase-master-2.81.zip`) and click `Install Add-on`
 7. Check the box next to `Import-Export: ASCII Scene Exporter` to enable to the addon
 
 To verify that the installation worked correctly, navigate to `File > Export`. There should be a new item, `ASCII Scene Exporter (.ase)`
