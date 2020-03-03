@@ -1,7 +1,4 @@
-To import Static Meshes into the Darkest Hour SDK, the models must be in a now defunct format known as `ASE` (ASCII Scene Export). This guide will walk you through how to export your models to this format using Blender.
-
-# Prerequisites
-* Blender 2.80+
+To import Static Meshes into the Darkest Hour SDK, the models must be in a now defunct format known as `ASE` (ASCII Scene Export). This guide will walk you through how to export your models to this format using Blender 2.8.
 
 # Installing the Addon
 We maintain a Blender addon named `io_export_ase` that can export your models to the ASE format.
@@ -15,3 +12,21 @@ We maintain a Blender addon named `io_export_ase` that can export your models to
 7. Check the box next to `Import-Export: ASCII Scene Exporter` to enable to the addon
 
 To verify that the installation worked correctly, navigate to `File > Export`. There should be a new item, `ASCII Scene Exporter (.ase)`
+
+# Exporting Models
+1. Select your completed model.
+2. Navigate to `File > Export > ASCII Scene Exporter (.ase)`
+3. Adjust the settings on the export dialog as needed
+4. Click `Export`.
+
+You can now import the ASE file into the SDK.
+
+> NOTE: It is recommended to *not* have `Remove Doubles` checked since this can result in incorrectly exported surface normals.
+
+# Additional Notes
+The export script itself was made by another group of people; we simply upgraded it to work for modern Blender versions. It really should be rewritten from scratch because the code is a total mess and there are a number of quirks that can make exporting the meshes a hassle, namely:
+
+* The model flipped along the X-axis upon being imported into the SDK
+* The Blender mesh is modified upon export, requiring you to hit Ctrl+Z to undo the changes if you want to make further modifications
+* Model scaling doesn't appear to work as intended
+* The default settings are wack
