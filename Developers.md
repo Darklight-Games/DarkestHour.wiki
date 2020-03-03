@@ -10,6 +10,9 @@
 * [[WOTgreal Installation]]
 * [[WOTgreal Debugging]]
 
+# Modelers
+* [[Importing Static Meshes from Blender]]
+
 # Levelers
 * [[Leveling Introduction]]
 * [[SDK Installation]]
