@@ -23,7 +23,7 @@ You can now import the ASE file into the SDK.
 
 > NOTE: It is recommended to *not* have `Remove Doubles` checked since this can result in incorrectly exported surface normals.
 
-# Additional Notes
+# Important Notes
 The export script itself was made by another group of people; we simply upgraded it to work for modern Blender versions. It really should be rewritten from scratch because the code is a total mess and there are a number of quirks that can make exporting the meshes a hassle, namely:
 
 * The model flipped along the X-axis upon being imported into the SDK
