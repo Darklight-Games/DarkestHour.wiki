@@ -26,7 +26,7 @@ You can now import the ASE file into the SDK.
 # Important Notes
 The export script itself was made by another group of people; we simply upgraded it to work for modern Blender versions. It really should be rewritten from scratch because the code is a total mess and there are a number of quirks that can make exporting the meshes a hassle, namely:
 
-* The model flipped along the X-axis upon being imported into the SDK
-* The Blender mesh is modified upon export, requiring you to hit Ctrl+Z to undo the changes if you want to make further modifications
+* The model is flipped along the X-axis upon being imported into the SDK
+* The Blender mesh is modified upon export, requiring you to undo the changes if you want to make further modifications
 * Model scaling doesn't appear to work as intended
 * The default settings are wack
