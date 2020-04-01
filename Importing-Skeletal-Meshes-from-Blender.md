@@ -15,6 +15,12 @@ We maintain a Blender addon named `io_export_psk_psa` that can export your model
 To verify that the installation worked correctly, navigate to `File > Export`. There should be two new items, `Unreal PSK (.psk)` and `Unreal PSA (.psa)`.
 
 # Exporting Models (PSK)
-1. Select the mesh you wish to export
+1. Select the mesh object you wish to export
 2. Navigate to `File > Export > Unreal PSK (.psk)`
 3. Click `Export`
+
+# Exporting Animations (PSA)
+1. Select the armature ojbect  with the animations (ie. [actions](https://docs.blender.org/manual/en/latest/animation/actions.html)) you wish to export
+2. Navigate to `File > Export > Unreal PSA (.psa)`
+3. Select the animations you wish to export from the list provided
+4. Click `Export`
