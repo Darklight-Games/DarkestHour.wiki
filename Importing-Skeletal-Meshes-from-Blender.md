@@ -13,3 +13,8 @@ We maintain a Blender addon named `io_export_psk_psa` that can export your model
 7. Check the box next to `Import-Export: PSK/PSA Exporter` to enable to the addon
 
 To verify that the installation worked correctly, navigate to `File > Export`. There should be two new items, `Unreal PSK (.psk)` and `Unreal PSA (.psa)`.
+
+# Exporting Models (PSK)
+1. Select the mesh you wish to export
+2. Navigate to `File > Export > Unreal PSK (.psk)`
+3. Click `Export`
