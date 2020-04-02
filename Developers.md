@@ -12,6 +12,7 @@
 
 # Modelers
 * [[Importing Static Meshes from Blender]]
+* [[Importing Skeletal Meshes from Blender]]
 
 # Levelers
 * [[Leveling Introduction]]
