@@ -20,7 +20,7 @@ To verify that the installation worked correctly, navigate to `File > Export`. T
 3. Click `Export`
 
 # Exporting Animations (PSA)
-1. Select the armature ojbect  with the animations (ie. [actions](https://docs.blender.org/manual/en/latest/animation/actions.html)) you wish to export
+1. Select the armature object  with the animations (ie. [actions](https://docs.blender.org/manual/en/latest/animation/actions.html)) you wish to export
 2. Navigate to `File > Export > Unreal PSA (.psa)`
 3. Select the animations you wish to export from the list provided
 4. Click `Export`
