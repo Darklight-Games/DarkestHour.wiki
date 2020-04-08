@@ -2,6 +2,9 @@
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
 
+# Guides
+* [[Creating New Vehicles]]
+
 # Programmers
 * [[Programming Standards]]
 * [[Creating a Mutator]]
