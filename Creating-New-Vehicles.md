@@ -10,10 +10,7 @@ This guide will step you through the process of getting a textured model into Da
 
 # Video Series
 
-1. [Mesh Preparation](https://www.youtube.com/watch?v=bfd9KAqJsBg)
-2. [Rigging the Turret](https://www.youtube.com/watch?v=fV2F1h5I98M)
-3. [Body Rigging and Export](https://www.youtube.com/watch?v=V3XdVnzMWR0)
-4. [Suspension and Final Rigging](https://www.youtube.com/watch?v=RVwL_EIZ5-c)
-5. [Animation and Collision](https://www.youtube.com/watch?v=kQv2f0CZ-ys)
+A full end-to-end video series of the process of getting the Daimler Armor Car into Darkest Hour can be found [here](https://www.youtube.com/watch?v=bfd9KAqJsBg&list=PLpgcNz9ofzT75jiB9R-b6MpCdVwL2let9).
 
-This is still a work in progress, more to come!
+# Work In Progress
+> This is still a work in progress. A written guide will be created once the full process has been run through in full on video.
