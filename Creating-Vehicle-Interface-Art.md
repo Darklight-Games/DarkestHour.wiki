@@ -3,7 +3,7 @@ When creating new vehicles, it's important as a final step to create the interfa
 This comprises of two major elements:
 
 1. The **"clock"** (top-down) images used for displaying the health of the vehicle and the rotation of the turret
-2. The **"profile"** image on the vehicle selection screen.
+2. The **"profile"** image on the vehicle selection screen
 
 This guide will show you how to take an existing vehicle from the game to create and implement interface art that is consistent with the style used throughout the game.
 
