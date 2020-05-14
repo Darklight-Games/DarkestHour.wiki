@@ -48,3 +48,6 @@ The server executable is called `ucc`. It lives in your `<INSTALL_DIR>/System` d
     ucc server DH-Brecourt?game=DH_Engine.DarkestHourGame -mod=DarkestHour -ini=DarkestHour.ini
 
 For Windows users, there is a batch file located at `<INSTALL_DIR>/System/dh_server_launcher.bat` that already has these commands pre-loaded.
+
+# Windows Server Info
+If you are running the server on a dedicated windows server machine with windows firewall on, you will need to allow UCC.exe on both UDP and TCP (all ports). And allow HTTP (port 80) traffic, this is for the Steam master server.
