@@ -10,8 +10,7 @@ Here are a few starting point recommendations and their prospects.
 Video tutorials can be a very good way to learn, but a lot of the time you will be bogged down by _currently_ unneeded information. Also video tutorials can assume you know something and leave an important step out, making them a bit frustrating. If you don't know what you are doing start with beginner tutorials.
 
 Recommended videos:
-* https://www.3dbuzz.com/training/view/unreal-tournament-2003-2004/creating-levels
-* http://www.3dbuzz.com/training/view/unreal-tournament-2003-2004/terrain
+* https://drive.google.com/drive/folders/1D5YYFXCNcmkHhJkyH9_nbvrhK-avpEa3
 * https://github.com/DarklightGames/DarkestHour/wiki/Leveling-Tips
 
 ### 2) Opening existing levels and playing around:
