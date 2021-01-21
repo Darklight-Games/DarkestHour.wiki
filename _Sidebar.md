@@ -15,21 +15,21 @@
 
 ### Guides
 * [[Creating New Vehicles]]
+* [[Vehicle HUD Icons]]
 
 ### Programmers
 * [[Programming Standards]]
-* [[Creating a Mutator]]
-* [[Creating Custom Constructions]]
-
-### WOTgreal
 * [[WOTgreal Installation]]
 * [[WOTgreal Debugging]]
+* [[Creating a Mutator]]
+* [[Creating Custom Constructions]]
+* [[ucpp]]
 
-### Modelers
+### 3D Artists
 * [[Importing Static Meshes from Blender]]
 * [[Importing Skeletal Meshes from Blender]]
 
-### Levelers
+### Level Designers
 * [[Leveling Introduction]]
 * [[SDK Installation]]
 * [[SDK Troubleshooting]]
