@@ -1,3 +1,7 @@
+**This tutorial is deprecated. See [[Importing Static Meshes from Blender|Importing-Static-Meshes-from-Blender]] instead.**
+
+***
+
 This guide will step you through the process of importing models as static meshes from Blender into Darkest Hour.
 
 # Prerequisites
