@@ -1,1 +1,1 @@
-This wiki is a work in progress. If you require more in-depth support, please contact contact [Colin Basnett](http://steamcommunity.com/id/cmbasnett/) on Steam.
+This wiki is a work in progress. If you require more in-depth support, please reach us out on [Discord](https://discord.gg/yennT9dA).
