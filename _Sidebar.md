@@ -1,11 +1,14 @@
-## [[Server Administrators|Server-Administration]]
-### Getting Started
+# Players
+* [[Beta Test]]
+* [[Troubleshooting]]
+
+# Server Administrators
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
 * [[Console Commands]]
 
-## [[Developers]]
+# Developers
 ### Getting Started
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
@@ -36,15 +39,6 @@
 * [[Template Levels]]
 * [[SDK Bugs]]
 
-### Debugging
-* [[Multiplayer Testing]]
-
 ### Tools
 * [[make]]
 * [[umodel]]
-* [[i18n]]
-
-### Continuous Integration
-* [[Jenkins Installation]]
-* [[Beta Test]]
-* [[Troubleshooting]]
