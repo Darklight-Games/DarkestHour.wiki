@@ -7,6 +7,7 @@
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
 * [[Console Commands]]
+* [[Debug & Admin Commands|https://github.com/DarklightGames/DarkestHour/wiki/Debug-&-Admin-Commands]]
 
 # Developers
 ### Getting Started
