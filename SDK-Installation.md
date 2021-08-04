@@ -11,7 +11,7 @@
 
 The SDK will then install. Once it has been installed, continue to the next section.
 
-# Create Shortcut
+# Create Shortcut (optional)
 To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need to create a shortcut to the Red Orchestra SDK and supply some special parameters so that it knows it is editing Darkest Hour and not Red Orchestra.
 
 1. In Windows Explorer, navigate to the Red Orchestra System directory (`%RODIR%/System`).
