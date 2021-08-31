@@ -21,4 +21,4 @@ debugspawnbots 1 32
 ```
 
 # Future of single-player with bots
-We're not interested in expanding and supporting single-player aspect of the game in any foreseeable future. This requires time and resources that are better spent elsewhere.
+We're not interested in expanding and supporting single-player aspect of the game. This requires time and resources that are better spent elsewhere.
