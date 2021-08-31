@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-* [[How to play with bots?]]
+* [[How to play with bots]]
 
 # Players
 * [[Beta Test]]
