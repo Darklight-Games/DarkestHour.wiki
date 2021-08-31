@@ -1,13 +1,13 @@
-# Player Tutorials
+# Tutorials
 * [[Beta Test]]
 * [[Troubleshooting]]
+* [[Console Commands]]
 * [[Bots]]
 
-# Server Administrators
+# Server Setup & Administration
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
-* [[Console Commands]]
 * [[Debug & Admin Commands|https://github.com/DarklightGames/DarkestHour/wiki/Debug-&-Admin-Commands]]
 
 # Developers
