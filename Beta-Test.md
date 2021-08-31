@@ -11,7 +11,7 @@ The public beta version of _Darkest Hour: Europe '44-'45_ can be acquired throug
 ![](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/clans/950898/6f4f3d651aa6c0c8abe8d4923d33541839b2e675.png)
 
 ## How do I play the beta build?
-1. Run **Darkest Hour: Europe '44-'45_** from Steam.
+1. Run **Darkest Hour: Europe '44-'45** from Steam.
 2. Join the Beta server.
 
 
