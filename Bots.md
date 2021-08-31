@@ -15,6 +15,8 @@ Where:
 * `<amount>` is the number of bots you want to add;
 * `[distance]` is the distance from player in meters (optional).
 
+If bots die and you want to spawn them again, you can skip the `addbots` command.
+
 ### Example
 Running these commands will spawn 32 bots for each team with Axis team spawning 100 meters away:
 ```
