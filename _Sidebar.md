@@ -4,7 +4,7 @@
 * [[Console Commands]]
 * [[Bots]]
 
-# Server Setup & Administration
+# Server Administration
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
