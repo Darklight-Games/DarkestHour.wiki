@@ -6,7 +6,7 @@ To spawn bots in "Practice" mode, open console (<kbd>`</kbd> by default), and ty
 
 Where:
 * `<amount>` is a number of bots you want to add;
-* `<team index>` team for which you want to spawn the bots (`0` — Axis, `1` — Allies).
+* `<team index>` is a team for which you want to spawn the bots (`0` — Axis, `1` — Allies).
 
 ### Example
 Running these commands will spawn 32 bots for each team:
