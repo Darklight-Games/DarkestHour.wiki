@@ -1,3 +1,9 @@
+# Team Indices
+Some commands below require you to provide a team index. This is a numeric value that refers to either Axis or Allied team (and in some cases, both of them):
+* **Axis:** `0`.
+* **Allies:** `1`.
+* **Both or Neutral**: `255` (not all commands that accept a team index support this).
+
 # Administrative
 ### `AdminLogin <Username:String> <Password:String>`
 Logs in as administrator.
