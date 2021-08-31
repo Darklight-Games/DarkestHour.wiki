@@ -1,4 +1,4 @@
-# Players
+# Player Tutorials
 * [[Beta Test]]
 * [[Troubleshooting]]
 * [[Bots]]
