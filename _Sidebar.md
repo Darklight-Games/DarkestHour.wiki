@@ -1,9 +1,7 @@
-# Frequently Asked Questions
-* [[How to play with bots]]
-
 # Players
 * [[Beta Test]]
 * [[Troubleshooting]]
+* [[Bots]]
 
 # Server Administrators
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
