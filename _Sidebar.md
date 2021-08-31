@@ -1,10 +1,10 @@
-# Tutorials
+# Darkest Hour: Europe '44-'45
 * [[Beta Test]]
 * [[Troubleshooting]]
 * [[Console Commands]]
 * [[Bots]]
 
-# Server Administration
+# Server Administrators
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
