@@ -1,16 +1,16 @@
-# Darkest Hour: Europe '44-'45
+# General Information
 * [[Beta Test]]
 * [[Troubleshooting]]
 * [[Console Commands]]
 * [[Bots]]
 
-# Server Administrators
+# Server Administration
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
 * [[Debug & Admin Commands|https://github.com/DarklightGames/DarkestHour/wiki/Debug-&-Admin-Commands]]
 
-# Developers
+# Development
 ### Getting Started
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
