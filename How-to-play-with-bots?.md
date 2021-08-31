@@ -1,6 +1,8 @@
 # Bot support and Practice mode
 
-_Darkest Hour: Europe '44-'45_ has a Practice mode where you can load maps locally and spawn bots. However, official maps normally don't include "pathing" required for bots to navigate, and the bots are very limited in their capabilities. They're **not suited for proper single-player experience**, and only good for target practice and testing/debugging.
+_Darkest Hour: Europe '44-'45_ has a Practice mode where you can load maps locally and spawn bots. However, official maps generally don't include "pathing" required for bots to navigate, and the bots are very limited in their capabilities. They're **not suited for regular playing**, and only good for target practice and testing/debugging.
+
+> NOTE: There are no plans to support fully-fledged "bot play" at the moment.
 
 # Spawning bots
 In Practice mode, open console (<kbd>`</kbd> by default) and type these commands in order, replacing values in brackets (don't include brackets):
@@ -19,6 +21,3 @@ addbots 64
 debugspawnbots 0 32 100
 debugspawnbots 1 32
 ```
-
-# Future of single-player with bots
-We're not interested in expanding and supporting single-player aspect of the game at the moment. This requires time and resources that are better spent elsewhere.
