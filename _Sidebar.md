@@ -5,6 +5,7 @@
 * [[Bots]]
 
 # Server Administration
+* [[IMPORTANT: Disclaimer For Server Owners|Disclaimer For Server Owners]]
 * [[Dedicated Server Installation|Dedicated-Server-Installation]]
 * [[Basic Server Configuration]]
 * [[Server Troubleshooting]]
