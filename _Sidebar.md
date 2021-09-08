@@ -37,6 +37,7 @@
 * [[SDK Installation]]
 * [[SDK Troubleshooting]]
 * [[Setting Up An Advance Level!]]
+* [[Level Preparation and Release Check List]]
 * [[Leveling Tips]]
 * [[Leveling Reference Sheet]]
 * [[Template Levels]]
