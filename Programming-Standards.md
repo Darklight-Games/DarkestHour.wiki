@@ -26,7 +26,7 @@ else
 {
     i = Goo();
 
-    switch(i)
+    switch (i)
     {
         case 0:
             Car();
