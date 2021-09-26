@@ -2,7 +2,7 @@ Darkest Hour has a number of custom surface types. Unfortunately we cannot renam
 
 | SurfaceType | Description |
 |-------------|-------------|
-| EST_Custom01 | Sand |
-| EST_Custom02 | Sandbags |
-| EST_Custom03 | Brick |
-| EST_Custom04 | Hedgerow |
+| `EST_Custom01` | Sand |
+| `EST_Custom02` | Sandbags |
+| `EST_Custom03` | Brick |
+| `EST_Custom04` | Hedgerow |
