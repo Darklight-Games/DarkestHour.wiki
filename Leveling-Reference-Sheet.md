@@ -1,26 +1,26 @@
-# SDK Dimensions: #
+# SDK Dimensions
 
 **ROScale:**
 ```
 1 meter = 60.352 UUs
 1 foot = 18.4UU 
 ```
-**Crouching Weapon Rest Height:**
+**Crouching Weapon Rest Height**
 
 `64uu`
 
-**Standing Weapon Rest Height:**
+**Standing Weapon Rest Height**
 
 `96uu`
 
-**Common Room Heights:**
+**Common Room Heights**
 ```
 128uu
 160uu (Good Common)
 192uu 
 ```
 
-# SDK Shortcuts: #
+# SDK Shortcuts
 | Shortcut | Action | Notes |
 |--------------------|------------------------------------------------------|-----------------------------|
 | `O` | Toggle rendering of volumes |  |
