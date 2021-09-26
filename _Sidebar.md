@@ -42,6 +42,7 @@
 * [[Leveling Reference Sheet]]
 * [[Template Levels]]
 * [[SDK Bugs]]
+* [[Custom Surface Types]]
 
 ### Tools
 * [[make]]
