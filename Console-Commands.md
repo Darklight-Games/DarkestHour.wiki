@@ -84,6 +84,9 @@ Adjusts the size of the neutral zone (range: `0..255`, default: `128`).
 ### `SetDangerZoneBalance <Factor:Int>`
 Shift the balance between axis and allied zones (range `-127..127`, default: `0`).
 
+### `DebugObjectiveSpawnDistance <Distance:Int>`
+Change the objective spawn distance threshold value. The distance value is in meters.
+
 ## Miscellaneous
 ### `DebugSetRoleLimit <Team:int> <RoleIndex:Int> <NewLimit:Int>`
 Quick test function to change a role's limit. Doesn't support bots.
