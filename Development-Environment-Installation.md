@@ -4,7 +4,7 @@ This guide will walk you through the steps needed to install the development env
 * You must be on a Windows OS (eg. Window 7, 8, 10 etc.)
 * You must have added the [[RODIR Environment Variable]].
 * You must have completed the [[SDK Installation]].
-* Make sure to have at least **8GB** of free disk space on the drive that Steam is installed on.
+* Make sure to have at least **16GB** of free disk space on the drive that Steam is installed on.
 
 # Install Python 3.5.4
 We use Python to supplement our various build processes.
