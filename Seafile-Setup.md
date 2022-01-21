@@ -18,6 +18,6 @@ Contact Colin Basnett on the Darklight Games Discord server to request an accoun
 
 | Input | Value |
 |-|-|
-| Server | `https://seafiles.darklightgames.com` |
+| Server | `https://seafile.darklightgames.com` |
 | Email / Username | Your Darklight Games Seafile email or username |
 | Password | Your Darklight Games Seafile password |
