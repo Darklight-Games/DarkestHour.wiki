@@ -13,6 +13,11 @@ Contact Colin Basnett on the Darklight Games Discord server to request an accoun
 
 1. Download and install the [Seafile client](https://www.seafile.com/en/download/).
 2. Open the Seafile client.
+3. Choose your Seafile folder. We recommend using the default value or the drive that has the most free space available.
+4. Add an account. Use the following information:
 
-TODO: fill in proper installation instructions
-https://help.seafile.com/syncing_client/install_sync/
+| Input | Value |
+|-|-|
+| Server | `https://seafiles.darklightgames.com` |
+| Email / Username | Your Darklight Games Seafile email or username |
+| Password | Your Darklight Games Seafile password |
