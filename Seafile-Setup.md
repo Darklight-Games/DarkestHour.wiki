@@ -11,6 +11,7 @@ Contact Colin Basnett on the Darklight Games Discord server to request an accoun
 
 # Getting Started
 
+1. Log into the [web portal](https://seafile.darklightgames.com/) to set a new password for your account.
 1. Download and install the latest [Seafile Desktop Syncing client](https://www.seafile.com/en/download/).
 2. Open the Seafile client.
 3. Choose your Seafile folder. We recommend using the default value or the drive that has the most free space available.
