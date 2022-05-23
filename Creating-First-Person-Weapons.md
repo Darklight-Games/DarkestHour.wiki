@@ -5,7 +5,7 @@ First person weapons should be scaled relatively to a similar RO weapon. For exa
 
 ~~First person weapons should have a scale factor of `40.325` relative to their real-world measurements.~~
 
-This is an arbitrary scaling value calculated from the first-person model for the MP40 in Red Orchestra.
+~~This is an arbitrary scaling value calculated from the first-person model for the MP40 in Red Orchestra.~~
 
 For example, if your real-world weapon is `800mm` in length, the length of the first-person weapon model should be `32,260mm`.
 
