@@ -1,7 +1,9 @@
 Creating first person animations is a labor intensive job for an artist.
 
 ## Scaling
-First person weapons should have a scale factor of `40.325` relative to their real-world measurements.
+First person weapons should be scaled relatively to a similar RO weapon. For example a new rifle to k98k or mosin, new SMG to Mp40. RO weapons have some scale inconsistencies between them, for example rifles tend to be smaller scaled than SMGs.
+
+~~First person weapons should have a scale factor of `40.325` relative to their real-world measurements.~~
 
 This is an arbitrary scaling value calculated from the first-person model for the MP40 in Red Orchestra.
 
