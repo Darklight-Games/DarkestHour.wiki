@@ -4,9 +4,9 @@ To make life simpler and to save time, it is recommended that each developer sto
 
 Now that you have located your Red Orchestra folder, perform the following steps:
 
-1. Press <kbd>⌘</kbd>+<kbd>Pause</kbd>.
-2. Click **Advanced System Settings**.
-3. From the **Advanced** tab, click **Environment Variables...**.
+1. Press <kbd>Windows Key</kbd>+<kbd>Pause</kbd>.
+2. In the Run window, type or paste (sysdm.cpl) and click OK.
+3. Click the **Advanced** tab, then **Environment Variables...**.
 4. Under the **User variables for <User Name>** group, press **New...**.
 5. For **Variable name**, input `RODIR`.
 6. For **Variable value**, input the full path to your [[Red Orchestra folder]] (eg. `C:\Program Files (x86)\Steam\steamapps\common\Red Orchestra`).
