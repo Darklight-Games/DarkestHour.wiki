@@ -5,7 +5,7 @@ To make life simpler and to save time, it is recommended that each developer sto
 Locate your [Red Orchestra folder](https://github.com/DarklightGames/DarkestHour/wiki/Red-Orchestra-folder), then perform the following steps:
 
 1. Press <kbd>Windows-Key</kbd>+<kbd>R</kbd>.
-2. In the Run window, type or paste `sysdm.cpl` and click OK.
+2. In the Run window, type or paste `sysdm.cpl` and click **OK**.
 3. Click the **Advanced** tab, then **Environment Variables...**.
 4. Under the **User variables for <User Name>** group, press **New...**.
 5. For **Variable name**, input `RODIR`.
