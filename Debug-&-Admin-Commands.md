@@ -79,7 +79,7 @@ This list of debug commands is not consolidated.
 
 ***
 
-**SetDangerZone** `(bool bEnalbed)`
+**SetDangerZone** `(bool bEnabled)`
 > Toggles the danger zone on and off.
 
 ***
