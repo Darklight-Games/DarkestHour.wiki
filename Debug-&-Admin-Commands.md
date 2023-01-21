@@ -74,6 +74,11 @@ This list of debug commands is not consolidated.
 
 ***
 
+**ShowDebugMap**
+>Toggles an overlay on the overhead map that displays NE and SW map bounds, as well as spawn and objective indices and DZ modifier values of objectives.
+
+***
+
 **SetDangerZone** `(bool bEnalbed)`
 > Toggles the danger zone on and off.
 
@@ -90,7 +95,7 @@ This list of debug commands is not consolidated.
 ***
 
 **SetInfluence** `(string InfluenceType, int Index, float Value)`
-> Modify DangerZone influence values of an individual objective, InfluenceType is value to modify (a=All, b=Base, n=Neutral, ax=Axis, al=Allies), Index is the objnum of the desired objective to modify, Value is the new modifier value.
+> Modify DangerZone influence values of an individual objective. InfluenceType is value to modify (a=All, b=Base, n=Neutral, ax=Axis, al=Allies), Index is the objnum of the desired objective to modify (Run ShowDebugMap command beforehand to display objective/spawn indices and current values), Value is the new modifier value.
 
 ***
 
