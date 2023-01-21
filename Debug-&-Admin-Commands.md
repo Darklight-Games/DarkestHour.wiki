@@ -89,6 +89,11 @@ This list of debug commands is not consolidated.
 
 ***
 
+**SetInfluence** `(string InfluenceType, int Index, float Value)`
+> Modify DangerZone influence values of an individual objective, InfluenceType is value to modify (a=All, b=Base, n=Neutral, ax=Axis, al=Allies), Index is the objnum of the desired objective to modify, Value is the new modifier value.
+
+***
+
 # Player Debug
 
 **BehindView** `(bool B)`
