@@ -23,7 +23,7 @@
 # SDK Shortcuts
 | Shortcut | Action | Notes |
 |--------------------|------------------------------------------------------|-----------------------------|
-| `S` | Toggle current selected actor highlight |  |
+| `S` | Toggle selection highlight | This is the green glow/highlight around currently selected actors |
 | `W` | Toggle rendering of static meshes |  |
 | `O` | Toggle rendering of volumes |  |
 | `F` | Toggle rendering of fog |  |
