@@ -23,9 +23,14 @@
 # SDK Shortcuts
 | Shortcut | Action | Notes |
 |--------------------|------------------------------------------------------|-----------------------------|
+| `S` | Toggle current selected actor highlight |  |
+| `W` | Toggle rendering of static meshes |  |
 | `O` | Toggle rendering of volumes |  |
 | `F` | Toggle rendering of fog |  |
 | `K` | Toggle rendering of sky portal |  |
+| `T` | Toggle rendering of terrain |  |
+| `H` | Toggle rendering of actors |  |
+| `B` | Toggle rendering of builder brush |  |
 | `Alt`+`Right Click` | Set active texture to selected face's texture |  |
 | `Alt`+`Left Click` | Apply active texture to selected face |  |
 | `Ctrl`+`Alt`+`Shift` | Band select tool | Orthographic viewports only |
