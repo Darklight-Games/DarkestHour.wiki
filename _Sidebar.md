@@ -26,7 +26,6 @@
 * [[WOTgreal Debugging]]
 * [[Creating a Mutator]]
 * [[Creating Custom Constructions]]
-* [[ucpp]]
 
 ### 3D Artists
 * [[Importing Static Meshes from Blender]]
