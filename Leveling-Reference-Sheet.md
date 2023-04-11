@@ -27,7 +27,7 @@
 | `W` | Toggle rendering of static meshes |  |
 | `O` | Toggle rendering of volumes |  |
 | `F` | Toggle rendering of fog |  |
-| `K` | Toggle rendering of sky portal |  |
+| `K` | Toggle rendering of sky/backdrop |  |
 | `T` | Toggle rendering of terrain |  |
 | `H` | Toggle rendering of actors |  |
 | `B` | Toggle rendering of builder brush |  |
