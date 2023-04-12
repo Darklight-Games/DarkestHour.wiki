@@ -1,7 +1,7 @@
 The Red Orchestra SDK is a buggy piece of garbage that's prone to crashing frequently if you don't know what kinds of things to avoid. This page is for enumerating all the ways the SDK fails us every day.
 
 # Click Delay
-* The SDK will go unresponsive when selecting an actor, surface or other object via 3d or 2d viewports (selections from menus such as Actor Search are fine) on a modern machine running Windows 8 or later.
+* The SDK will go unresponsive when selecting an actor, surface or other object via 3d or 2d viewports (selections from menus such as Actor Search are fine) on modern PCs running Windows 8 or later.
 
 WORKAROUNDS: 
 * Reduce number of actors in your field of view by zooming in completely and facing away from other actors (such as completely towards the ground or sky) on the given viewport prior to making a selection. This will reduce the likelihood and severity of unresponsiveness.
