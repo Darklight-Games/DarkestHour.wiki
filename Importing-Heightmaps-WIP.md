@@ -2,7 +2,7 @@ Before converting a heightmap, you first need to find one. DH requires Black and
 Such as:
 https://tangrams.github.io/heightmapper/#10.75/51.8807/10.2111
 
-## Importing Heightmap to DH:
+## Importing the Heightmap to DH:
 
 ### 1) Get a black and white DEM image of the area you need without any map labels, roads or other markings:
 ![](https://cdn.discordapp.com/attachments/339840687698608141/1095398926691078214/image.png)
