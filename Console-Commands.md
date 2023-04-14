@@ -95,6 +95,9 @@ Quick test function to change a role's limit. Doesn't support bots.
 ### `Stat <All|Audio|FPS|Game|Hardware|Net|None|Render>`
 Displays debugging stats related to various game subsystems.
 
+### `FixedVisibility`
+Fixes the engine's visibility from your current point of view. You can walk around and see what exactly is being drawn, check that antiportals are working, object cull distances, etc. Useful for visualizing and identifying areas that need culling optimization. Enter it again to turn it off.
+
 ### `RMode <Mode:Integer[0..7]>`
 Changes the rendering mode. The default render mode is `7`.
 
