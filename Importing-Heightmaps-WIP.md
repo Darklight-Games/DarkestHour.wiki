@@ -1,6 +1,7 @@
 Before converting a heightmap, you first need to find one. DH requires Black and White heightmaps.
 Such as:
-https://tangrams.github.io/heightmapper/#10.75/51.8807/10.2111
+https://tangrams.github.io/heightmapper/#10.75/51.8807/10.2111  
+In these type of maps (also called a [DEM](https://en.wikipedia.org/wiki/Digital_elevation_model)) the blackest parts are the low parts in the terrain. The more the grey values move to white the higher that part of the terrain is. So the whitest pixel is the highest point in the terrain. 
 
 ## Importing the Heightmap to DH:
 
@@ -10,7 +11,7 @@ https://tangrams.github.io/heightmapper/#10.75/51.8807/10.2111
 ### 3) Use an image editing tool (like Photoshop or Paint.net) to resize your image to 512x512 pixels.
 ### 4) Save it as .bmp file.
 ### 5) Get Terresculptor 2.0 (it's free): http://www.demenzunmedia.com/home/support/
-### 6) Import your BMP into Terresculptor.
+### 6) Import your .BMP into Terresculptor.
 ### 7) Use the Terresculptor tools to improve your terrain (this is its own tutorial). The pure image often shows very jagged terrain and extreme differences between the low and high points, Terresculptor allows you to fix this easily.
 ### 8) When you are happy with the heightmap, export the terrain as: Unreal G16 Heightmap.
 ### 9) Import the G16 Heightmap file into the myLevel package of your map using the SDK texture browser.
