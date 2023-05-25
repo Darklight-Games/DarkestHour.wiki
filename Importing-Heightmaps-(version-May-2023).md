@@ -17,5 +17,5 @@ The pure image often shows very jagged terrain and extreme differences between t
 ### 8) When you are happy with the heightmap, export the terrain as: *Unreal G16 Heightmap*.
 ### 9) Import the G16 Heightmap file into the myLevel package of your map using the SDK texture browser.
 ### 10) Select your desired TerrainInfo actor and in the TerrainInfo properties add your new heightmap as the TerrainMap: 
-You might have to play around with the z-value of the terrain, to get the scaling right. 
+You might have to play around with the Z-value of the terrain, to get the scaling right. 
 ![](https://media.discordapp.net/attachments/339840687698608141/1095400991718907915/image.png)
