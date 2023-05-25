@@ -13,7 +13,7 @@ In these type of maps (also called a [DEM](https://en.wikipedia.org/wiki/Digital
 ### 5) Get Terresculptor 2.0 (it's free): http://www.demenzunmedia.com/home/support/
 ### 6) Import your .BMP into Terresculptor (should be straight forward upon opening Terresculptor).
 ### 7) Use the Terresculptor tools to improve your terrain (this is its own tutorial). 
-The pure image often shows very jagged terrain and extreme differences between the low and high points. Terresculptor allows you to fix this easily, mainly with tools from the *modify* and * transform* tabs at the top.
+The pure image often shows very jagged terrain and extreme differences between the low and high points. Terresculptor allows you to fix this easily, mainly with tools from the *modify* and *transform* tabs at the top.
 ### 8) When you are happy with the heightmap, export the terrain as: Unreal G16 Heightmap.
 ### 9) Import the G16 Heightmap file into the myLevel package of your map using the SDK texture browser.
 ### 10) Select your desired TerrainInfo actor and in the TerrainInfo properties add your new heightmap as the TerrainMap: 
