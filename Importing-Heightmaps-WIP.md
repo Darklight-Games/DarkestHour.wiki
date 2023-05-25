@@ -1,6 +1,6 @@
 Before converting a heightmap, you first need to find one. DH requires Black and White heightmaps.
 Such as:
-https://tangrams.github.io/heightmapper/#10.75/51.8807/10.2111  
+https://tangrams.github.io/heightmapper/
 In these type of maps (also called a [DEM](https://en.wikipedia.org/wiki/Digital_elevation_model)) the blackest parts are the low parts in the terrain. The closer the pixel value is to white (255) the higher that part of the terrain is. So the whitest pixel is the highest point in the terrain, the blackest pixel is the lowest point in the terrain.
 
 ## Importing the Heightmap to DH:
