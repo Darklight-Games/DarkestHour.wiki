@@ -34,3 +34,7 @@ Your level references `shawjBondarevo_SM.usx` which has a ghost reference to the
 # Terrain Layers Have Seams or Black Sections In-Game #
 
 Ensure that all terrain layer alpha maps match the terrain heightmap in resolution. Check that the base layer of the terrain is painted to cover 100% of the terrain. Lastly, try changing sector size of the terrain in the TerrainInfo actor to a different value, then back to its original. 
+
+# Tearing Effect on Terrain Layers #
+
+If you notice that certain terrain layers have a "tearing" effect when looking at them while moving, try matching the U and V scales of said layers. Significantly offset scaling may cause this issue.
