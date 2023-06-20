@@ -33,4 +33,4 @@ Your level references `shawjBondarevo_SM.usx` which has a ghost reference to the
 
 # Terrain Layers Have Seams or Black Sections In-Game #
 
-Ensure that all terrain layer alpha maps match the terrain heightmap in resolution, ensure that the base layer of the terrain is painted 100% and try changing sector size of the terrain to a different value, then back to its original. 
+Ensure that all terrain layer alpha maps match the terrain heightmap in resolution. Check that the base layer of the terrain is painted to cover 100% of the terrain. Lastly, try changing sector size of the terrain in the TerrainInfo actor to a different value, then back to its original. 
