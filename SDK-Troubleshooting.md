@@ -30,3 +30,7 @@ This could be several issues.  Kill-Z is a height at which pawns are killed, so 
 # Load error regarding Bondarevo_T.Glass : Shader Bondarevo_T.Glass.glassShader
 
 Your level references `shawjBondarevo_SM.usx` which has a ghost reference to the above shader, which doesn't exist. Never reference any assets in `shawjBondarevo_SM.usx` and to remove references to it,  you can just convert the assets you do reference to `myLevel` package
+
+# Terrain Layers Have Seams or Black Spots In-Game #
+
+Ensure that all terrain layer alpha maps match the terrain heightmap in resolution, ensure that the base layer of the terrain is painted 100% and try changing sector size of the terrain to a different value, then back to its original. 
