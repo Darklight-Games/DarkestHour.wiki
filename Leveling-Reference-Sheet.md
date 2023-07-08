@@ -36,5 +36,5 @@
 | `Ctrl`+`Alt`+`Left Click` | Band select tool | Orthographic viewports only |
 | `Ctrl`+`W` | Duplicate selected actor(s) |  |
 | `Shift`+`B` | Select all faces of the currently selected brush(es) |  |
-| `Shift`+`Middle Click` | Ruler tool | Orthographic viewports only |
+| `Shift`+`Middle Click` | Ruler tool | Measures distance between two points in Unreal Units (orthographic viewports only) |
 
