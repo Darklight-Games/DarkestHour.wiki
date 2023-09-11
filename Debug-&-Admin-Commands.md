@@ -171,30 +171,48 @@ This list of debug commands is not consolidated.
 **EngineFire**
 > Debug command to start an engine fire for testing effect offsets.
 
+***
+
 **HullFire**
 > Debug command to start a hull fire for testing effect offsets.
+
+***
 
 **SetFEOffset** `(int X Offset, int Y Offset, int Z Offset)`
 > Debug command to adjust position of driver's hatch fire effect.
 
+***
+
 **DamageVehicle** `(optional bool bDestroyVehicle)`
 > Debug command to damage current vehicle, set bool to 1 to destroy vehicle.
 
+***
+
 **KillEngine**
 > Debug command to destroy current vehicle's engine.
+
+***
 
 **DamTrack** `(string Track)`
 > Debug command to damage current vehicle's tracks.
 > L = Left track, R = Right track, B = Both.
 
+***
+
 **ShowColMesh**
 > Debug command to toggle showing any optional collision mesh attachments.
+
+***
 
 **ToggleMesh**
 > Debug command to toggle between interior and exterior mesh for driver and other positions that utilize different mesh types.
 
+***
+
 **ToggleViewLimit**
 > Debug command to toggle view limit constraints in vehicle positions.
+
+***
 
 **SetViewLimits** `(int NewPitchUp, int NewPitchDown, int NewYawRight, int NewYawLeft)`
 > Debug command to adjust view limits in vehicle positions.
