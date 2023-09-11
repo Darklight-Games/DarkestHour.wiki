@@ -169,7 +169,7 @@ This list of debug commands is not consolidated.
 # Vehicle Debug
 
 
-**DebugPenetration** `bool Enable`
+**DebugPenetration** `(bool bEnabled)`
 > Debug command for printing weapon and armor penetration information into the log (shows armor, slopes, effective armor and penetration characteristics of shells, shatter chance, etc.).
 
 ***
