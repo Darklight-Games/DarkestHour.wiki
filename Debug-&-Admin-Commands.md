@@ -174,5 +174,5 @@ This list of debug commands is not consolidated.
 **HullFire**
 > Command to start a hull fire for testing effect offsets.
 
-**SetFEOffset** `(int NewX, int NewY, int NewZ)`
+**SetFEOffset** `(int X Offset, int Y Offset, int Z Offset)`
 > Debug command to adjust position of driver's hatch fire effect.
