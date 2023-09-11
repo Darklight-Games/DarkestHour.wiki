@@ -168,6 +168,12 @@ This list of debug commands is not consolidated.
 
 # Vehicle Debug
 
+
+**DebugPenetration** `bool Enable`
+> Debug command for printing weapon and armor penetration information into the log (shows armor, slopes, effective armor and penetration characteristics of shells, shatter chance, etc.).
+
+***
+
 **EngineFire**
 > Debug command to start an engine fire for testing effect offsets.
 
@@ -217,3 +223,7 @@ This list of debug commands is not consolidated.
 **SetViewLimits** `(int NewPitchUp, int NewPitchDown, int NewYawRight, int NewYawLeft)`
 > Debug command to adjust view limits in vehicle positions.
 
+***
+
+**SetRumbleVol** `(float NewValue)`
+> Debug command to adjust the volume of the interior rumble sound.
