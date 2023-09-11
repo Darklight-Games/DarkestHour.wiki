@@ -168,4 +168,11 @@ This list of debug commands is not consolidated.
 
 # Vehicle Debug
 
-TODO!
+**EngineFire**
+> Command to start an engine fire for testing effect offsets.
+
+**HullFire**
+> Command to start a hull fire for testing effect offsets.
+
+**SetFEOffset** `(int NewX, int NewY, int NewZ)`
+> Debug command to adjust position of driver's hatch fire effect.
