@@ -16,3 +16,4 @@ WORKAROUNDS:
 # Crashes
 * Undoing (`Ctrl`+`Z`) any action that involves a `Projector` actor will generate [this crash](https://gist.github.com/cmbasnett/91f46bf32fa50be400fcc8cf09d963be).
 * Importing an animation set name with the same name as a mesh in the same package will generate a crash.
+* Attempting to play a sound group with no sounds assigned will generate a crash.
