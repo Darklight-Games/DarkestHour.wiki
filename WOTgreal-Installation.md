@@ -1,4 +1,8 @@
-WOTgreal is the de-facto IDE for programming in UnrealScript.
+~~WOTgreal is the de-facto IDE for programming in UnrealScript.~~
+
+> IMPORTANT: We now recommend using VS Code with the [UnrealScript extension](https://marketplace.visualstudio.com/items?itemName=EliotVU.uc) instead of WOTgreal.
+
+This guide is left here for posterity.
 
 # Installation #
 
