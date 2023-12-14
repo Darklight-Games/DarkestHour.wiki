@@ -5,13 +5,13 @@ Translations are submitted to our online Weblate portal: https://weblate.darklig
 It is recommended that you reach out to the development team before submitting translations. Please do not submit translations unless you are a native speaker of the language.
 
 # Syncing Translations
-Provided you have the development environment installed, syncing the translations from Weblate to the your development version of the game game is very easy.
+Syncing the translations from Weblate to the your development version of the game is easy.
 
 ## Prequisities
 
-1. Python 3
-2. virtualenv
-3. git
+1. [[Development Environment Installation]]
+3. virtualenv installed 
+4. git installed
 
 To sync the translations, simply run this batch file: `%RODIR%/tools/i18n/sync.bat`.
 
@@ -22,6 +22,8 @@ Note Weblate can sometimes take a while to "submit" recently made translations t
 Unlike modern games that have native True Type font rendering built into their engines, Unreal Engine 2 renders fonts using what are called "bitmap fonts". Therefore, this means that adding or updating fonts requires the bitmap fonts to be generated via the game's SDK using a script.
 
 Manually creating and maintaining this script would be a laborious and painful process, which is why we have a script that will generate the fonts used by the game, and you simply need to execute the script in the SDK whenever the fonts need to be updated.
+
+Before starting, make sure that all of the fonts in the `%RODIR%/DarkestHourDev/Fonts` folder are installed on your machine locally.
 
 Simply follow these steps:
 
