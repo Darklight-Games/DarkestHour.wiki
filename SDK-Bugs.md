@@ -12,8 +12,7 @@ WORKAROUNDS:
 * The SDK can sometimes initialize with a white space where the viewports are supposed to be. To fix this, go to `View`>`Viewports`>`Configure...` then click`OK`.
 * Exporting assets from packages will fail if the target directory has "special characters" (eg. `C:\Users\mikołaj\Desktop\tex`). It's likely that any path that can't be directly converted to [Windows-1252](https://en.wikipedia.org/wiki/Windows-1252) encoding will fail.
 * Importing/exporting sound files will fail if the origin or target directory contains spaces (eg. `C:\Users\Admin\Desktop\Sound Export`).
-* The static 'myLevel' package is showing many statics that aren't even used in the level.
-### This is an issue with naming of textures. You likely have a terrain layer or a texture named the same as an actor, static, or something else in the level. For example: I once had the height map layer named the same as the terrain actor, which caused me a huge headache on why the myLevel package was bugging out. This might also be true for naming of any type of asset, not just textures.
+* The static 'myLevel' package is showing many statics that aren't even used in the level. This is an issue with asset naming. You likely have a terrain layer or a texture named the same as an actor, static, or something else in the level. For example: the height map layer is named the same as the terrain actor.
 
 # Crashes
 * Undoing (`Ctrl`+`Z`) any action that involves a `Projector` actor will generate [this crash](https://gist.github.com/cmbasnett/91f46bf32fa50be400fcc8cf09d963be).
