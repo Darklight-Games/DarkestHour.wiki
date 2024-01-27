@@ -7,7 +7,7 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 # Install the Latest BDK Release
 
-1. Download and run the .msi installer file for the latest release version found here(https://github.com/DarklightGames/bdk_addon/releases).
+1. Download and run the .msi installer file for the latest release version found here (https://github.com/DarklightGames/bdk_addon/releases).
 
 # Install the BDK Addon
 
