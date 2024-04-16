@@ -14,9 +14,10 @@ ApplicationPaths[1]=/images
 bEnabled=True
 ListenPort=8075
 ```
-To be able to access the WebAdmin panel, you must provide an admin user/password.  The admin file is in RO/System it is called xAdmin.ini. The server must not be running for you to edit this file.
 
-After you have set up your WebAdmin, you can use by navigating to: `http://<your_server_ip>:8075`.
+After you have set up your WebAdmin, you can use it by navigating to: `http://<your_server_ip>:8075`.
+
+To be able to access the WebAdmin panel, you must provide an admin user/password.  The admin file is in RO/System it is called xAdmin.ini. The server must not be running for you to edit this file.
 
 ## Enabling Map Voting
 In WebAdmin, you can enable the server to use map lists for voting (so players don't vote for undesired maps).  You can also do this via the `DarkestHour.ini` configuration file, but doing it from WebAdmin is easier. You will find the check box under `Defaults > Map Voting` and look for `Use MapLists`. To make sure the server properly saves this, shut down the server and restart.
