@@ -13,7 +13,7 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 1. Open Blender.
 
-2. Press CTRL+, to open preferences menu.
+2. Open Preferences menu (Edit>Preferences or CTRL+,).
 
 3. Navigate to the "Extensions" tab.
 
@@ -35,7 +35,21 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 # Build the Asset Library
 
-1. Placeholder.
+1. Open Blender preferences (Edit>Preferences or CTRL+,).
+
+2. Navigate to the "Extensions" tab. 
+
+3. Search BDK Addon.
+
+4. Click the arrow to expand the options menu for the addon.
+
+5. Under the preferences tab of the addon, click "Repositories", then click the + button and "Create Repository".
+
+6. Click the folder icon in the pop-up that will appear and navigate to your Red Orchestra game folder, then click accept.
+
+7. Name it "DarkestHourDev" or "DarkestHour", depending on whether or not you have the development environment installed from the prerequisites, then click OK.
+
+8.
 
 # Done!
 Nice work, you're now ready to start mapping with the BDK!
