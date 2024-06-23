@@ -25,10 +25,6 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 7. Click install and move on to the next section.
 
-# Configure Blender
-
-1. Placeholder.
-
 # Build the Asset Library
 
 1. Open Blender preferences (Edit>Preferences or CTRL+,).
