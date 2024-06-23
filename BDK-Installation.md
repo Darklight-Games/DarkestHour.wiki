@@ -23,7 +23,11 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 # Install the BDK Addon
 
-1. Placeholder.
+1. After following the above steps, return to the search bar in the Blender extensions menu.
+
+2. Search: BDK Addon
+
+3. Click install and move on to the next step.
 
 # Configure Blender
 
