@@ -17,10 +17,6 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 1. Placeholder.
 
-# Install the BDK CLI Addon
-
-1. Placeholder.
-
 # Setup Virtual Environment
 
 1. Placeholder.
