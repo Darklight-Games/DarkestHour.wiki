@@ -49,7 +49,11 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 7. Name it "DarkestHourDev" or "DarkestHour", depending on whether or not you have the development environment installed from the prerequisites, then click OK.
 
-8.
+8. Click "Packages", then click "Scan". The list will populate with all assets from your selected repository folder.
+
+9. Click "Build Assets". This process will take some time, depending on your computer's CPU performance, on average about 10-20 minutes.
+
+10. Once finished, your asset list should now show as "Up to date".
 
 # Done!
 Nice work, you're now ready to start mapping with the BDK!
