@@ -17,11 +17,11 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 3. Navigate to the "Extensions" tab.
 
-4. In the search bar type or copy/paste: Unreal PSK/PSA
+4. In the search bar type or copy/paste: `Unreal PSK/PSA`
 
 5. Click install and go back to the search bar.
 
-6. Search: BDK Addon
+6. Search: `BDK Addon`
 
 7. Click install and move on to the next section.
 
