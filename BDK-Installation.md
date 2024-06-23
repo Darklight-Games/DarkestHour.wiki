@@ -11,7 +11,15 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 # Install the PSA_PSK Addon
 
-1. Placeholder.
+1. Open Blender.
+
+2. Press CTRL+, to open preferences menu.
+
+3. Navigate to the "Extensions" tab.
+
+4. In the search bar type or copy/paste: Unreal PSK/PSA
+
+5. Click install and move on to the next step.
 
 # Install the BDK Addon
 
