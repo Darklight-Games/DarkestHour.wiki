@@ -5,19 +5,15 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 * You must have completed the [[Development Environment Installation]].
 * Make sure to have at least **25GB** of free disk space on the drive that you will install the BDK to.
 
-# Install the Latest BDK Release
+# Install the Custom Blender Build
 
 1. Download and run the .msi installer file for the latest release version found [here](https://github.com/DarklightGames/bdk_addon/releases).
-
-# Install the BDK Addon
-
-1. Placeholder.
 
 # Install the PSA_PSK Addon
 
 1. Placeholder.
 
-# Setup Virtual Environment
+# Install the BDK Addon
 
 1. Placeholder.
 
