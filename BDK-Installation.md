@@ -2,8 +2,8 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 # Prerequisites
 * You must be on Windows 10 or later.
-* You must have completed the [[Development Environment Installation]] (if installing for Darkest Hour, this step can be skipped if installing the BDK for other Unreal Engine-based games).
 * Make sure to have at least **25GB** of free disk space on the drive that you will install the BDK to.
+* Not required, but highly recommended to complete the [[Development Environment Installation]].
 
 # Install the Custom Blender Build
 
