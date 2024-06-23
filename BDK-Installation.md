@@ -9,7 +9,7 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 1. Download and run the .msi installer file for the latest release version found [here](https://github.com/DarklightGames/bdk_addon/releases).
 
-# Install the PSA_PSK Addon
+# Install the Addons
 
 1. Open Blender.
 
@@ -19,15 +19,11 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 
 4. In the search bar type or copy/paste: Unreal PSK/PSA
 
-5. Click install and move on to the next step.
+5. Click install and go back to the search bar.
 
-# Install the BDK Addon
+6. Search: BDK Addon
 
-1. After following the above steps, return to the search bar in the Blender extensions menu.
-
-2. Search: BDK Addon
-
-3. Click install and move on to the next step.
+7. Click install and move on to the next section.
 
 # Configure Blender
 
