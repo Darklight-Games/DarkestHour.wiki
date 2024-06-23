@@ -38,4 +38,4 @@ This guide will walk you through the steps needed to install the BDK (Blender De
 1. Placeholder.
 
 # Done!
-Nice work! You're now ready to work with the BDK!
+Nice work, you're now ready to start mapping with the BDK!
