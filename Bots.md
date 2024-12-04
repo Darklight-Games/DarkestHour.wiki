@@ -8,7 +8,7 @@ _Darkest Hour: Europe '44-'45_ has a Practice mode where you can load maps local
 
 In Practice mode, open console (<kbd>`</kbd> by default) and type these commands in order, replacing values in brackets (don't include brackets):
 1. `addbots <amount>`.
-2. `debugspawnbots <team index> <amount> [distance]`.
+2. `spawnbots <team index> <amount> [distance]`.
 
 Where:
 * `<team index>` is the team for which you want to spawn the bots (`0` — Axis, `1` — Allies);
