@@ -6,10 +6,10 @@ This guide will walk you through the steps needed to install the development env
 * You must have completed the [[SDK Installation]].
 * Make sure to have at least **32GB** of free disk space on the drive that Steam is installed on.
 
-# Install Python 3.5.4
+# Install Python 3.11
 We use Python to supplement our various build processes.
 
-1. Download and run the [Python 3.5.4](https://www.python.org/downloads/release/python-354/) installer.
+1. Download and run the [Python 3.11](https://www.python.org/downloads/release/python-3110/) installer.
 1. During the installation, ensure that **Add Python to environment variables** is checked.
 
 # Install Git #
