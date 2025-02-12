@@ -16,10 +16,6 @@
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
 
-### Guides
-* [[Creating New Vehicles]]
-* [[Vehicle HUD Icons]]
-
 ### Programmers
 * [[Programming Standards]]
 * [[WOTgreal Installation]]
