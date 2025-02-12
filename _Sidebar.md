@@ -18,10 +18,7 @@
 
 ### Programmers
 * [[Programming Standards]]
-* [[WOTgreal Installation]]
-* [[WOTgreal Debugging]]
 * [[Creating a Mutator]]
-* [[Creating Custom Constructions]]
 
 ### 3D Artists
 * [[Importing Static Meshes from Blender]]
