@@ -88,7 +88,7 @@ Adjusts the size of the neutral zone (range: `0..255`, default: `128`).
 Shift the balance between axis and allied zones (range `-127..127`, default: `0`).
 
 ### `SetInfluence <InfluenceType, Index, Value>`
-> Modify DangerZone influence values of an individual objective. InfluenceType is value to modify (a=All, b=Base, n=Neutral, ax=Axis, al=Allies), Index is the objnum of the desired objective to modify (Run ShowDebugMap command beforehand to display objective/spawn indices and current values), Value is the new modifier value.
+Modify DangerZone influence values of an individual objective. InfluenceType is value to modify (a=All, b=Base, n=Neutral, ax=Axis, al=Allies), Index is the objnum of the desired objective to modify (Run ShowDebugMap command beforehand to display objective/spawn indices and current values), Value is the new modifier value.
 
 ### `DebugObjectiveSpawnDistance <Distance:Int>`
 Change the objective spawn distance threshold value. The distance value is in meters.
