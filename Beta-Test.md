@@ -6,7 +6,7 @@ The public beta version of _Darkest Hour: Europe '44-'45_ can be acquired throug
 3. Right-click **Darkest Hour: Europe '44-'45** then select **Properties**.
 4. Select the **Betas** tab.
 5. Under **Private Betas**, input the password of the private beta and click **Check Code**.
-5. From the **Beta Participation** drop-down, select **public-playtest - Public playtesting branch**.
+5. From the **Beta Participation** drop-down, select `italy-playtest`.
 6. Click **Close**.
 
 ## How do I play the beta build?
