@@ -1,7 +1,7 @@
 This guide will walk you through the steps needed to install the development environment on your Windows machine.
 
 # Prerequisites
-* You must be on a Windows OS (eg. Window 7, 8, 10 etc.)
+* You must be on a Windows OS (eg. Window 7, 8, 10, 11 etc.)
 * You must have added the [[RODIR Environment Variable]].
 * You must have completed the [[SDK Installation]].
 * Make sure to have at least **32GB** of free disk space on the drive that Steam is installed on.
