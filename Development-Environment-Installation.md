@@ -42,5 +42,7 @@ git lfs install --force
 # Done!
 Nice work! You're now ready to work with DarkestHourDev! Now what?
 
-* You can now run the development version of the game by running `%RODIR%/System/DarkestHourDev.bat`. Be aware that this batch file will *compile* the game's code files if necessary. Compilation can fail if there are errors in your code.
-* You can run the development version of the SDK by running `%RODIR%/System/DHEd.bat`.
+* To launch the development version of the game, run `Red Orchestra/System/DarkestHourDev.bat`.
+* To launch the development version of the SDK, run `Red Orchestra/System/DHEd.bat`.
+
+Be sure to add shortcuts to these .bat files to your Desktop to make running the game and SDK easier.
