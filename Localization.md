@@ -1,3 +1,20 @@
+Darkest Hour: Europe '44-'45 is localized to the following languages:
+
+* English
+* Russian
+* Ukrainian
+* Polish
+
+The game uses the language of the Steam Client to determine which localization appears. Do the following steps to change the Steam Client Language:
+
+1. Open Steam.
+2. Navigate to the `Settings` page (Steam > Settings).
+3. Open the `Interface` panel.
+4. Find `Steam Client Language` and select one of the support languages above.
+5. Click `Restart Now` to restart Steam.
+
+Now when you join Darkest Hour, the game will be localized into the target language!
+
 # Submitting Translations
 
 Translations are submitted to our online Weblate portal: https://weblate.darklightgames.com/
@@ -13,13 +30,13 @@ Syncing the translations from Weblate to the your development version of the gam
 3. virtualenv installed 
 4. git installed
 
-To sync the translations, simply run this batch file: `%RODIR%/tools/i18n/sync.bat`.
+To sync the translations, simply run this batch file: `%RODIR%/tools/localization/sync_localization.bat`.
 
 Note Weblate can sometimes take a while to "submit" recently made translations to the repository.
 
 # Font Generation
 
-Unlike modern games that have native True Type font rendering built into their engines, Unreal Engine 2 renders fonts using what are called "bitmap fonts". Therefore, this means that adding or updating fonts requires the bitmap fonts to be generated via the game's SDK using a script.
+Unlike modern games that have native True Type font rendering built into their engines, Unreal Engine 2 renders fonts using what are called [bitmap fonts](https://en.wikipedia.org/wiki/Computer_font#BITMAP). Therefore, this means that adding or updating fonts requires the bitmap fonts to be generated via the game's SDK using a script.
 
 Manually creating and maintaining this script would be a laborious and painful process, which is why we have a script that will generate the fonts used by the game, and you simply need to execute the script in the SDK whenever the fonts need to be updated.
 
