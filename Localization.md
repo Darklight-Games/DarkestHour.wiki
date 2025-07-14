@@ -44,7 +44,7 @@ Before starting, make sure that all of the fonts in the `%RODIR%/DarkestHourDev/
 
 Simply follow these steps:
 
-1. Run `%RODIR%/tools/i18n/generate_fonts.bat`.
+1. Run `%RODIR%/tools/localization/generate_fonts.bat`.
 2. Copy <kbd>Ctrl+C</kbd> the `EXEC ...` command that is printed out in the command window.
 3. Open the RedOrchestra SDK.
 4. Click the Console button (it's near the bottom left)
