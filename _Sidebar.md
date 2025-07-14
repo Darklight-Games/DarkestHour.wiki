@@ -1,6 +1,7 @@
 # General Information
 * [[Beta Test]]
 * [[Troubleshooting]]
+* [[Localization]]
 * [[Console Commands]]
 * [[Bots]]
 
