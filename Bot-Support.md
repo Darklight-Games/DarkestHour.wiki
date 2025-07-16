@@ -12,4 +12,4 @@ We do not have any plans to add bot support.
 
 # But I really want to play with bots!
 
-We can highly recommend playing online with others. Don't worry about your skill level, everybody starts out a newbie! Just have fun and ask your fellow players for help if you have questions. Be sure to join the [Discord](http://discord.gg/EEwFhtk) and ask any questions in the `#newbie-help-desk` channel. We hope to see you on the battlefield!
+We **highly** recommend playing online with others. Don't worry about your skill level, everybody starts out a newbie! Just have fun and ask your fellow players for help if you have questions. Be sure to join the [Discord](http://discord.gg/EEwFhtk) and ask any questions in the `#newbie-help-desk` channel. We hope to see you on the battlefield!
