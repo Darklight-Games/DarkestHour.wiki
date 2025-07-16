@@ -3,7 +3,7 @@
 * [[Troubleshooting]]
 * [[Localization]]
 * [[Console Commands]]
-* [[Bots]]
+* [[Bot Support]]
 
 # Server Administration
 * [[IMPORTANT: Disclaimer For Server Owners|Disclaimer For Server Owners]]
