@@ -1,9 +1,11 @@
 Darkest Hour: Europe '44-'45 is localized to the following languages:
 
 * English
-* Russian
-* Ukrainian
+* German
 * Polish
+* Russian
+* Spanish
+* Ukrainian
 
 The game uses the language of the Steam Client to determine which localization appears. Do the following steps to change the Steam Client Language:
 
