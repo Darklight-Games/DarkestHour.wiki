@@ -1,7 +1,7 @@
 # Prerequisites
 To run the development version of the game via Proton, the default command that Steam uses to launch the game needs to be modified. For this we need to create a shim that will strip the default parameters passed to Red Orchestra executable and allow us to replace them with our own.
 
-Navigate to `Darkest Hour: Europe '44-'45` properties in the Steam library and add the line below to `Launch Options`.
+Navigate to _Darkest Hour: Europe '44-'45_ properties in the Steam library and add the line below to `Launch Options`.
 ```bash
 exe=RedOrchestraLargeAddressAware.exe; cmd=$(sed -re "s/$exe('?) .*'?--'? /$exe\1 /" -e "s/ '?--multi'?//" <<< "%command%"); [[ "%command%" == *"--multi"* ]] && { exe0=${exe/.exe/_0.exe}; cp -up System/$exe System/$exe0; cmd="${cmd//waitforexitandrun/run}"; eval "$cmd & ${cmd/$exe/$exe0}"; } || eval "$cmd"
 ```
