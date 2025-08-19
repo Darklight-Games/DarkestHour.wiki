@@ -15,22 +15,22 @@ steam -applaunch 1280 # launches non-development client
 
 To override the default behavior, we can launch the game via Steam CLI and append `--` to the command, followed by our own options. 
 ```bash
-steam -applaunch 1280 -- -mod DarkestHourDev # launches dev client
+steam -applaunch 1280 -- -mod=DarkestHourDev # launches dev client
 ```
 
 ### Examples
 
 ```bash
-steam -applaunch 1280 -- 127.0.0.1 -mod DarkestHourDev # launch dev client and connect to a local server
+steam -applaunch 1280 -- 127.0.0.1 -mod=DarkestHourDev # launch dev client and connect to a local server
 ```
 
 ```bash
-steam -applaunch 1280 -- DH-Target_Range.rom?quickstart=true -mod DarkestHourDev -log # launch dev client on Target Range and show log window
+steam -applaunch 1280 -- DH-Target_Range.rom?quickstart=true -mod=DarkestHourDev -log # launch dev client on Target Range and show log window
 ```
 
 # Running two clients with `--multi`
 The shim we added to the launch options adds a `--multi` parameter; when used, it will launch two clients simultaneously.
 
 ```bash
-steam -applaunch 1280 -- 127.0.0.1 -mod DarkestHourDev --multi # run and connect two dev clients to a local server
+steam -applaunch 1280 -- 127.0.0.1 -mod=DarkestHourDev --multi # run and connect two dev clients to a local server
 ```
