@@ -1,5 +1,5 @@
 # Prerequisites
-To run the development version of the game via Proton, the default command that Steam uses to launch the game needs to be modified. For this we need to create a shim that will strip the default parameters passed to Red Orchestra executable and allow us to replace them with our own.
+To run the development version of the game via Proton, the default command that Steam uses to launch the game needs to be modified. For this we need to create a shim that will strip the default parameters passed to _Red Orchestra_ executable and allow us to replace them with our own.
 
 Navigate to _Darkest Hour: Europe '44-'45_ properties in the Steam library and add the line below to `Launch Options`.
 ```bash
