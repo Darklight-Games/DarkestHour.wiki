@@ -29,7 +29,7 @@ steam -applaunch 1280 -- DH-Target_Range.rom?quickstart=true -mod=DarkestHourDev
 ```
 
 # Running two clients with `--multi`
-The shim we added to the launch options adds a `--multi` parameter; when used, it will launch two clients simultaneously.
+The shim we added to the launch options implements a `--multi` parameter; when used, it will launch two clients simultaneously.
 
 ```bash
 steam -applaunch 1280 -- 127.0.0.1 -mod=DarkestHourDev --multi # run and connect two dev clients to a local server
