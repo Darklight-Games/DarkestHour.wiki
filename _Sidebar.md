@@ -16,6 +16,7 @@
 ### Getting Started
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
+* [[Running Development Clients on Linux]]
 
 ### Programmers
 * [[Programming Standards]]
