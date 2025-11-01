@@ -10,10 +10,10 @@ eval $(python tools/scripts/clear-windowpositions.py DarkestHourDev/System/Darke
 Once the shim is added to the launch options, running the SDK from Steam GUI or via command line (without any external parameters) will launch Red Orchestra SDK.
 
 ```bash
-steam -applaunch 1220
+steam -applaunch 1220 # launches RO editor
 ```
 
 To override the default behavior, we can launch the game via Steam CLI and append `--` to the command, followed by our own options. 
 ```bash
-steam -applaunch 1220 -- -mod=DarkestHourDev -nogamma
+steam -applaunch 1220 -- -mod=DarkestHourDev -nogamma # launches development version of the SDK with applied fixes
 ```
