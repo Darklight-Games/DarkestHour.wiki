@@ -17,7 +17,7 @@
 * [[Development Environment Installation]]
 * [[Development Pipeline]]
 * [[Running Development Clients on Linux]]
-* [[Running Development SDK on Linux]]
+* [[Running SDK on Linux]]
 
 
 ### Programmers
