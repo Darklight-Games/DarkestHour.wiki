@@ -23,6 +23,7 @@ To launch the SDK for Darkest Hour (or any mod of Red Orchestra), you will need 
 5. Select the **Shortcut** tab.
 6. Under **Target**, input `cmd /c "%RODIR%\System\DHEdLive.bat"`
 8. Click **OK**.
+9. You can right-click the shortcut again and select "Pin to Start Menu" or "Pin to Taskbar" for easy access.
 
 > If you want to create a shortcut for the development version of the game (`DarkestHourDev`), simply follow the process above but use `DHEd.bat` instead.
 
