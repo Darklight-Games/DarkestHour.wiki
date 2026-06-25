@@ -6,7 +6,7 @@
 # Installation
 1. Open Steam.
 2. Navigate to **Tools** from **Library**.
-3. Double-click **Red Orchestra SDK Beta**.
+3. Double-click **RedOrchestra SDK Beta**.
 4. Click **Next**.
 
 The SDK will then install. Once it has been installed, continue to the next section.
